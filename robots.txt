@@ -1,0 +1,5 @@
+# Pre-launch: keep this site out of search indexes.
+# At launch, replace the Disallow line with "Disallow:" (allow all)
+# and remove the <meta name="robots" content="noindex"> tag from index.html.
+User-agent: *
+Disallow: /

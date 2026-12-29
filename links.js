@@ -1,0 +1,36 @@
+/*
+ * LIDAR manuscript landing page: links and feature flags.
+ * This is the ONE place to fill in external links before launch.
+ *
+ * Leave a url as "" to show it as a "coming soon" placeholder.
+ * Set a url (full https://...) to turn the placeholder into a live link.
+ */
+window.LIDAR_SITE = {
+  links: {
+    // Zenodo record for the manuscript / data deposit
+    zenodo:  { label: "Zenodo",        url: "" },
+    // Nostr post, as shown on Primal (https://primal.net/e/nevent1...)
+    nostr:   { label: "Nostr (Primal)", url: "" },
+    // Bitcoin etch transaction on Mempool (https://mempool.space/tx/<txid>)
+    bitcoin: { label: "Bitcoin Etch",  url: "" }
+  },
+
+  // DOI shown in the "Cite this" block. Leave "" for the placeholder.
+  doi: "",
+
+  // Preprint / journal citation line (DOI is appended automatically).
+  citation: "McKernan K, McKernan C, Kane B, Houde N, Carvalho J, Helbert Y. LIDAR enables multichannel high resolution melting and short amplicon quantification. Medicinal Genomics, Beverly, MA, USA.",
+
+  // Giscus comments (backed by GitHub Discussions).
+  // Giscus only works on a PUBLIC repository with Discussions enabled.
+  // Keep enabled: false until the repo is public; then fill repoId/categoryId
+  // from https://giscus.app and set enabled: true.
+  giscus: {
+    enabled: false,
+    repo: "anandamide420/lidar-multichannel-hrm",
+    repoId: "",
+    category: "General",
+    categoryId: "",
+    term: "LIDAR multichannel HRM manuscript: Open Peer Review"
+  }
+};

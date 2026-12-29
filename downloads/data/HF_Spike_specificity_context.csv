@@ -1,0 +1,3 @@
+screen_date,query,query_length_nt,assembly,chromosome,exact_match_nt,start_in_primer_1_based,end_in_primer_1_based,reference_start_1_based,reference_end_1_based
+2026-12-09,Original Spike Cy5 Direct,24,GRCh38,chr19,17,3,19,47428924,47428940
+2026-12-09,Original Spike Cy5 Direct,24,GRCh38,chr16,15,2,16,24214999,24215013

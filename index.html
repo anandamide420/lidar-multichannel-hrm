@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Pre-launch: remove this noindex tag (and update robots.txt) when the site goes public. -->
+<meta name="robots" content="noindex, nofollow" />
+<title>LIDAR enables multichannel high resolution melting and short amplicon quantification</title>
+<meta name="description" content="LIDAR (Longitudinal ID of Amplified Reporters) enables multichannel high resolution melting and short amplicon quantification. Manuscript, figures, data and interactive plate viewer." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232563eb'/><text x='16' y='22' font-size='15' font-family='sans-serif' font-weight='700' fill='white' text-anchor='middle'>L</text></svg>" />
+<link rel="stylesheet" href="assets/style.css" />
+<script>
+  // Apply saved theme before paint to avoid a flash.
+  try { if (localStorage.getItem('lidar-theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}
+</script>
+<script src="links.js"></script>
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top">LIDAR Multichannel HRM</a>
+    <nav class="nav" aria-label="Sections">
+      <a class="tab" href="#abstract">Abstract</a>
+      <a class="tab" href="#figures">Figures</a>
+      <a class="tab primary" href="viewer/LIDAR_Viewer_Publication_V84_HF.html">Plate Viewer</a>
+      <a class="tab" href="#downloads">Downloads</a>
+      <a class="tab" href="#cite">Cite</a>
+    </nav>
+    <div class="links">
+      <a class="pill csv" href="downloads/LIDAR_source_data.zip" download>⬇ Source Data (ZIP)</a>
+      <span data-links style="display:contents"></span>
+      <button type="button" class="pill comments" data-comments title="Open peer review &amp; comments">💬 Comments</button>
+      <button type="button" class="pill icon-btn" id="themeToggle" aria-label="Switch theme">☀ Light</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Manuscript · Medicinal Genomics</div>
+        <h1>LIDAR enables multichannel high resolution melting and short amplicon quantification</h1>
+        <p class="authors">Kevin McKernan, Caleb McKernan, Brendan Kane, Nathan Houde, Juliana Carvalho, Yvonne Helbert</p>
+        <p class="affil">Medicinal Genomics, Beverly, MA, USA</p>
+        <div class="hero-actions">
+          <a class="btn primary big" href="viewer/LIDAR_Viewer_Publication_V84_HF.html">Open the interactive plate viewer →</a>
+          <a class="btn" href="downloads/LIDAR_manuscript.pdf" target="_blank" rel="noopener">Manuscript (PDF)</a>
+          <a class="btn" href="downloads/LIDAR_supplement.pdf" target="_blank" rel="noopener">Supplement (PDF)</a>
+        </div>
+        <figure class="ga">
+          <div class="imgbox" data-zoom="figures/Graphical_abstract.png"><img src="figures/Graphical_abstract.png" alt="Graphical abstract: How amplicon length changes the apparent amount of DNA" width="3760" height="1652"></div>
+          <figcaption><strong>Graphical abstract.</strong> The lipid nanoparticle illustrates a possible fragment distribution. The plot shows observed vaccine-minus-control Cq relative to the 51 bp assay in one BNT162b2 vial (Figure 8).</figcaption>
+          <div class="ga-links"><a href="figures/Graphical_abstract.svg" target="_blank" rel="noopener">SVG ↗</a> · <a href="figures/Graphical_abstract.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
+        </figure>
+      </div>
+    </div>
+
+    <section id="abstract" class="abstract">
+      <div class="wrap">
+        <h2>Abstract</h2>
+        <p>Quantitative PCR estimates of residual DNA in mRNA vaccines vary widely between laboratories, in part because the result depends on where primers sit and how long the amplicon is. Hydrolysis probes cannot measure the short fragments that dominate degraded samples, and intercalating dyes cannot distinguish targets in multiplex. LIDAR (Longitudinal ID of Amplified Reporters) solves both problems with a labeled primer that fluoresces on duplex formation and stays attached to the product through melting. LIDAR produced melt transitions in five fluorescence channels, detected Spike products as short as 46 bp, and matched hydrolysis-probe length profiles wherever an internal probe fit. In a BNT162b2 vial assayed across eight Spike amplicons from 51 to 303 bp, signal fell by more than five calibrated cycles (&gt;32-fold) with length in both Cy5 LIDAR and SYBR Green, and at 51 bp Cy5 gave a melt call in all seven templated wells (three vaccine, four standard) where the instrument called no SYBR peak. Combined with the &gt;100-fold difference reported between Spike regions protected as RNA:DNA hybrids and the plasmid backbone, assay design alone can move a single ng/dose estimate by roughly 3,200-fold. Residual DNA should therefore be measured with multi-length, multi-locus arrays that report each target span.</p>
+      </div>
+    </section>
+
+    <section id="key-results">
+      <div class="wrap">
+        <h2>Key results</h2>
+        <div class="kr">
+        <div class="card"><div class="big">five</div><div class="lbl">fluorescence channels with LIDAR melt transitions</div><div class="src">Source: Abstract</div></div>
+        <div class="card"><div class="big">46 bp</div><div class="lbl">shortest Spike product detected</div><div class="src">Source: Abstract</div></div>
+        <div class="card"><div class="big">&gt;32-fold</div><div class="lbl">signal loss, more than five calibrated cycles, from 51 to 303 bp</div><div class="src">Source: Abstract</div></div>
+        <div class="card"><div class="big">all seven</div><div class="lbl">templated wells with a Cy5 melt call at 51 bp, where the instrument called no SYBR peak</div><div class="src">Source: Abstract</div></div>
+        <div class="card"><div class="big">3,200-fold</div><div class="lbl">roughly how far assay design alone can move a single ng/dose estimate</div><div class="src">Source: Abstract</div></div>
+        </div>
+        <p class="kr-note">Every value in this strip appears verbatim in the abstract.</p>
+      </div>
+    </section>
+
+    <section id="viewer">
+      <div class="wrap">
+        <div class="viewer-callout">
+          <div>
+            <h2 style="margin-bottom:0">Interactive plate viewer</h2>
+            <p>The LIDAR publication viewer contains the original amplification and melt traces, plate annotations, controls, assay flags and downloadable calculations behind Figures 1–7, plus the HF-Spike standard-curve comparisons and the Figure S6c threshold analysis. It runs entirely in your browser.</p>
+          </div>
+          <a class="btn primary big" href="viewer/LIDAR_Viewer_Publication_V84_HF.html">Open the interactive plate viewer →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="figures">
+      <div class="wrap">
+        <h2>Figures</h2>
+        <div class="gallery">
+      <figure class="fig wide" id="figure-1">
+        <div class="imgbox" data-zoom="figures/Figure_1.png"><img src="figures/Figure_1.png" alt="Figure 1" width="3025" height="1165" loading="lazy"></div>
+        <figcaption><strong>Figure 1.</strong> LIDAR reports duplex formation. A flexible single strand can bring fluorophore and quencher close together. The proposed duplex geometry increases their separation and restores fluorescence. The lower-right well shows the bright state. The source photograph lacks sample identifiers.<br><a class="full" href="figures/Figure_1.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig" id="figure-2">
+        <div class="imgbox" data-zoom="figures/Figure_2_amplicon_lengths.png"><img src="figures/Figure_2_amplicon_lengths.png" alt="Figure 2" width="2680" height="2740" loading="lazy"></div>
+        <figcaption><strong>Figure 2.</strong> Primer positions and aligned spans. A, the Spike FAM probe (bases 56–79) is reverse complementary to overlapping segments of the reverse primers at labels 60, 70 and 80. The Ori HEX probe (47–70) shares the orientation of the reverse primers at 60 and 70 and competes for the same strand. B and C pair nominal labels with aligned lengths. The shortest Ori bar marks both possible endpoints. D shows signals on the repaired Pfizer standard and final Pfizer/gBlock plate. Exclusions include the template-independent FAM signal at 70 and the heterodimer at 90 in every channel. Table S5 maps the separate HF-Spike array used in Figure 8.<br><a class="full" href="figures/Figure_2_amplicon_lengths.png" target="_blank" rel="noopener">Full size PNG ↗</a> · <a class="full" href="figures/Figure_2_amplicon_lengths.svg" target="_blank" rel="noopener">SVG ↗</a></figcaption>
+      </figure>
+      <figure class="fig" id="figure-3">
+        <div class="imgbox" data-zoom="figures/Figure_3.png"><img src="figures/Figure_3.png" alt="Figure 3" width="4680" height="2220" loading="lazy"></div>
+        <figcaption><strong>Figure 3.</strong> Duplex-associated dequenching in five LIDAR channels. Upper panels show single-stranded Probers (SS, dashed) and duplex preparations (DS, solid); lower panels show DS/SS fluorescence ratios. Shared axes preserve the observed differences in signal and contrast. One SS/DS pair is shown per Prober from three HRM-only runs. SUN is recorded in the HEX channel. The FAM and Texas Red duplex traces plateau near 65,000 RFU. Detector saturation would make the corresponding low-temperature ratios lower bounds. Full preparation details and source wells are in Supplementary Methods S1.<br><a class="full" href="figures/Figure_3.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig" id="figure-4">
+        <div class="imgbox" data-zoom="figures/Figure_4.png"><img src="figures/Figure_4.png" alt="Figure 4" width="2520" height="1925" loading="lazy"></div>
+        <figcaption><strong>Figure 4.</strong> Dual LIDAR with and without added TaqMan. A/B: Cy5/FAM Spike amplification; C/D: Quasar 705/Texas Red Ori amplification with HEX measured in both conditions. E/F: corresponding HRMs, with solid lines for dual LIDAR and dashed lines for added TaqMan. Lines and shading show triplicate means and ranges. Amplification is baseline-subtracted; the dotted line marks 300 RFU. Each primer was 250 nM without TaqMan or 200 nM with 100 nM TaqMan. Templates were nominal 400 bp gBlocks. Ori background signals are shown in Figure S9.<br><a class="full" href="figures/Figure_4.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig wide" id="figure-5">
+        <div class="imgbox" data-zoom="figures/Figure_5.png"><img src="figures/Figure_5.png" alt="Figure 5" width="3183" height="1035" loading="lazy"></div>
+        <figcaption><strong>Figure 5.</strong> Pfizer vaccine DNA across the original array. Each 20 µL reaction contained 8 µL of a 1:100 dilution. Rows A–C of the V84 “Vaccine triplicates” run supplied the LIDAR and hydrolysis means ± SD. Each row G SYBR well measured both targets together. Hollow symbols mark exclusions. Table S1 maps assay labels to aligned lengths.<br><a class="full" href="figures/Figure_5.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig wide" id="figure-6">
+        <div class="imgbox" data-zoom="figures/Figure_6.png"><img src="figures/Figure_6.png" alt="Figure 6" width="2999" height="1124" loading="lazy"></div>
+        <figcaption><strong>Figure 6.</strong> Within-well SYBR minus LIDAR Cq on intact DNA. Each series uses the median offset at label 100 as its reference (105 bp Ori, 106 bp Spike). Thin lines show individual dilutions. Thick lines and bars show medians and median absolute deviations. Hollow points are excluded from the fits in Section S2.<br><a class="full" href="figures/Figure_6.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig" id="figure-7">
+        <div class="imgbox" data-zoom="figures/Figure_7.png"><img src="figures/Figure_7.png" alt="Figure 7" width="3216" height="1930" loading="lazy"></div>
+        <figcaption><strong>Figure 7.</strong> Same-plate calibration. A and B show vaccine minus gBlock Cq (mean ± triplicate SD) and fitted lines at 300 RFU. Hollow markers indicate exclusions. C shows break rates with 95% confidence intervals and corresponding decay lengths. D compares the largest and smallest abundance estimates within each reporter before and after fitting the length effect (Section S3).<br><a class="full" href="figures/Figure_7.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig" id="figure-8">
+        <div class="imgbox" data-zoom="figures/Figure_8_HF_Spike.png"><img src="figures/Figure_8_HF_Spike.png" alt="Figure 8" width="3360" height="2728" loading="lazy"></div>
+        <figcaption><strong>Figure 8.</strong> Paired Cy5 LIDAR and SYBR Green measurements from one BNT162b2 vial. A, mean vaccine Cq by HF-Spike amplicon length. B, mean vaccine Cq minus the Cq of one intact gBlock well matched by length and reporter. Positive values indicate later vaccine detection. A and B use a 300 RFU threshold without length rescaling of SYBR Green. Bars show ±1 SD of three vaccine replicates and exclude control uncertainty. C and D, 51 bp melt derivatives (−dRFU/dT) for Cy5 LIDAR and SYBR Green, respectively. Solid lines show three vaccine replicates, dashed lines show four gBlock dilutions and dotted lines show the no-template control. All seven templated wells had a Cy5 melt call at 81.5 °C and no SYBR Green call (Table S4c). See Section S6 for sensitivity analyses.<br><a class="full" href="figures/Figure_8_HF_Spike.png" target="_blank" rel="noopener">Full size PNG ↗</a> · <a class="full" href="figures/Figure_8_HF_Spike.svg" target="_blank" rel="noopener">SVG ↗</a></figcaption>
+      </figure>
+        </div>
+        <h3 style="font-size:22px;margin-top:34px">Supplementary figures</h3>
+        <div class="gallery">
+      <figure class="fig" id="figure-s1">
+        <div class="imgbox" data-zoom="figures/Figure_S1.png"><img src="figures/Figure_S1.png" alt="Figure S1" width="1326" height="1296" loading="lazy"></div>
+        <figcaption><strong>Figure S1.</strong> End labeling counts molecules; intercalation conflates count with length. (Schematic.) (a) In the single-Prober configuration shown, LIDAR end-labels each amplicon with a single reporter, so short, medium, and long products each carry one reporter; a SYBR-type intercalator instead binds along the duplex and accumulates more dye as the amplicon lengthens. (b) At a fixed molecule count, the end-label signal is flat across amplicon length while the intercalator signal rises with length (signal ≈ count × length). (c) Two samples can give equal intercalator signal yet hold different molecule counts (four short fragments versus one long fragment), so an intercalator reports them as equal where the truth is unequal, whereas end labeling distinguishes them.<br><a class="full" href="figures/Figure_S1.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig wide" id="figure-s2">
+        <div class="imgbox" data-zoom="figures/Figure_S2.png"><img src="figures/Figure_S2.png" alt="Figure S2" width="3149" height="1196" loading="lazy"></div>
+        <figcaption><strong>Figure S2.</strong> Direct-Prober sequences. Each Prober is shown base by base. Spike_Cy5_FQ15-9 carries Cy5 at the 5′ end and an internal BHQ-2-dT at position 15; Ori_Q705_QF19-9 is inverted, carrying BHQ-3 at the 5′ end and an internal Quasar 705-dT at position 19. Nine bases lie 3′ of the modified position in each, and both Probers are complementary to the target over their full length. The outlined base marks the modified dT. Each Prober is a single oligonucleotide that primes the target directly and carries its own reporter pair, so no separate reporter oligonucleotide is present in the reaction.<br><a class="full" href="figures/Figure_S2.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig" id="figure-s3">
+        <div class="imgbox" data-zoom="figures/Figure_S3.png"><img src="figures/Figure_S3.png" alt="Figure S3" width="3900" height="2100" loading="lazy"></div>
+        <figcaption><strong>Figure S3.</strong> Label spacing in the five selected LIDAR Probers. Bars show the number of nucleotides preceding the internal modified dT in the sequences listed in Table S3: FAM reverse Spike, 14; SUN reverse Ori, 14; Texas Red reverse Ori, 16; Cy5 Spike direct, 14; and Quasar 705 Ori direct, 18. FAM and Quasar 705 use a 5′ quencher and internal fluorophore-dT (Q–F); SUN, Texas Red and Cy5 use a 5′ fluorophore and internal quencher-dT (F–Q). Counts exclude the modified dT; its corresponding 1-based positions are 15, 15, 17, 15 and 19. These sequence spacings describe the selected designs, not physical dye–quencher distances or a measured optimum.<br><a class="full" href="figures/Figure_S3.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig wide" id="figure-s4">
+        <div class="imgbox" data-zoom="figures/Figure_S4.png"><img src="figures/Figure_S4.png" alt="Figure S4" width="3464" height="1232" loading="lazy"></div>
+        <figcaption><strong>Figure S4.</strong> Comparing vaccine samples with same-length gBlock controls brings LIDAR and SYBR into close agreement. (Data; accompanying viewer mixed-6 and mixed-7 paired Pfizer/gBlock runs.) Cq is the first crossing of 300 RFU after five-cycle baseline subtraction. (a, b) Ori and Spike Cq against nominal length on intact gBlock and Pfizer vaccine, with both replicate plates shown; Prober and SYBR report the same molecules within each well. Hollow points at labels 50 and 90 remain visible but are excluded. (c) Pfizer-minus-gBlock ΔCq. Pooled slopes were 0.96 and 0.97 Cq per 100 nominal bp on Ori (Prober and SYBR) and 0.93 and 1.10 on Spike. This comparison largely accounts for differences between the two detection chemistries as amplicon length increases. (Viewer path: select either mixed run, Size tab; values can be reproduced from the Raw data tab at 300 RFU.)<br><a class="full" href="figures/Figure_S4.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig wide" id="figure-s5">
+        <div class="imgbox" data-zoom="figures/Figure_S5.png"><img src="figures/Figure_S5.png" alt="Figure S5" width="3123" height="1155" loading="lazy"></div>
+        <figcaption><strong>Figure S5.</strong> Estimated Cq penalty at 233 on the nominal size scale. (Data; accompanying viewer final Pfizer/gBlock run, rows A–C and G; 300-RFU threshold after five-cycle baseline subtraction.) (a) Mean Pfizer Cq across all eleven labels for both Probers and both hydrolysis probes; hollow points are the declared exclusions at labels 50 (Probers), 90 (all) and 70 (FAM). (b) Interpolated penalty at 233 relative to label 100 decomposed into the same reporter&#x27;s intact-gBlock length cost and residual fragmentation component. Total penalties were 3.03, 3.47, 3.68, and 3.76 Cq for Cy5, FAM, Quasar 705, and HEX; the four-reporter mean was 3.49 Cq, comprising 2.23 intrinsic and 1.26 fragmentation. (Viewer path: final Pfizer/gBlock run, Size and Raw data tabs.)<br><a class="full" href="figures/Figure_S5.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig wide" id="figure-s6">
+        <div class="imgbox" data-zoom="figures/Figure_S6.png"><img src="figures/Figure_S6.png" alt="Figure S6" width="3681" height="1217" loading="lazy"></div>
+        <figcaption><strong>Figure S6.</strong> Reporter differences on intact gBlocks. A, median SYBR minus LIDAR Cq relative to label 100 (Ori, −1.94 and Spike, −1.70 cycles per doubling of nominal size). B, median hydrolysis minus LIDAR Cq on the repaired Pfizer four-plex plate. Hollow symbols in A and B mark excluded observations. C, hydrolysis minus LIDAR Cq at the lowest paired input for each assay under each rule. Circles show V84 channel thresholds and diamonds show the common 300 RFU threshold. The selected dilution changed for Spike 250 (E9 to F9) and Ori 150 (F7 to E7). See Section S2 and Figure_S6c_threshold_audit.csv.<br><a class="full" href="figures/Figure_S6.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig" id="figure-s7">
+        <div class="imgbox" data-zoom="figures/Figure_S7.png"><img src="figures/Figure_S7.png" alt="Figure S7" width="2875" height="1759" loading="lazy"></div>
+        <figcaption><strong>Figure S7.</strong> An illustrative color swap. A, both products produce FAM and SUN amplification signals. Product A uses FAM TaqMan and SUN LIDAR, while product B reverses these assignments. B, the retained LIDAR signal gives a SUN melt for A and a FAM melt for B. Curves and temperatures are schematic. Mixed-target decoding remains to be tested.<br><a class="full" href="figures/Figure_S7.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig" id="figure-s8">
+        <div class="imgbox" data-zoom="figures/Figure_S8.png"><img src="figures/Figure_S8.png" alt="Figure S8" width="3067" height="1449" loading="lazy"></div>
+        <figcaption><strong>Figure S8.</strong> Proposed combinations on a five-color instrument. A, several products could share a channel if their melt peaks can be resolved. B, each off-diagonal cell pairs a TaqMan dye (lower left) with a LIDAR dye (upper right). Five single colors and 20 ordered pairs would yield 25 possible labels before further separation by melting. The number of labels distinguishable in a mixture remains untested.<br><a class="full" href="figures/Figure_S8.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig" id="figure-s9">
+        <div class="imgbox" data-zoom="figures/Figure_S9.png"><img src="figures/Figure_S9.png" alt="Figure S9" width="2520" height="1925" loading="lazy"></div>
+        <figcaption><strong>Figure S9.</strong> No-template controls for Figure 4. (A, B) Spike NTCs without and with FAM TaqMan (D1/D2). (C, D) Ori NTCs without and with HEX TaqMan (D5/D6). (E, F) Corresponding HRMs; solid, dual LIDAR; dashed, added TaqMan. Each trace represents one NTC well. Channels, processing and axis limits match Figure 4. Neither Spike NTC crossed 300 RFU in FAM or Cy5. Ori controls contain background signals, including late amplification in D6 and a Texas Red fluorescence drift in D5; a threshold crossing alone does not establish target-specific amplification. No NTC subtraction was applied to the sample traces. The D6 peaks at 83.0 °C in Texas Red and 85.0 °C in Quasar 705 overlap A6–C6 (83.0 °C and 84.5–85.0 °C, respectively). These are maxima of the unsmoothed negative RFU derivative above 70 °C. Melt temperature alone cannot identify the source of the blank signal.<br><a class="full" href="figures/Figure_S9.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+      <figure class="fig" id="figure-s10">
+        <div class="imgbox" data-zoom="figures/Figure_S10.png"><img src="figures/Figure_S10.png" alt="Figure S10" width="1534" height="1456" loading="lazy"></div>
+        <figcaption><strong>Figure S10.</strong> BNT162b2 vial labels. Both photographed vials show lot EN9581 and a printed expiry of 05/2021. The December 28 HF-Spike experiment (Figure 8) used one vial from this lot. Rows A–C were technical replicates of the same preparation.<br><a class="full" href="figures/Figure_S10.png" target="_blank" rel="noopener">Full size PNG ↗</a></figcaption>
+      </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads">
+      <div class="wrap">
+        <h2>Downloads</h2>
+        <div class="dl-grid">
+          <div class="dl-card">
+            <h3>Manuscript</h3>
+            <ul class="dl-list">
+          <li><a href="downloads/LIDAR_manuscript.pdf" target="_blank" rel="noopener">Manuscript (PDF)</a><span class="meta">1.9 MB</span></li>
+          <li><a href="downloads/LIDAR_supplement.pdf" target="_blank" rel="noopener">Supplementary Information (PDF)</a><span class="meta">2.3 MB</span></li>
+          <li><a href="figures/Graphical_abstract.pdf" target="_blank" rel="noopener">Graphical abstract (PDF)</a><span class="meta">1.8 MB</span></li>
+            </ul>
+          </div>
+          <div class="dl-card">
+            <h3>Interactive viewer</h3>
+            <ul class="dl-list">
+          <li><a href="viewer/LIDAR_Viewer_Publication_V84_HF.html" target="_blank" rel="noopener">LIDAR publication plate viewer (HTML)</a><span class="meta">7.6 MB</span></li>
+          <li><a href="viewer/LIDAR_Viewer_Publication_V84_HF.html" download>Viewer file (download)</a><span class="meta">7.6 MB</span></li>
+            </ul>
+            <p class="dl-note">A single self-contained HTML file; it also opens offline.</p>
+          </div>
+          <div class="dl-card">
+            <h3>Source data</h3>
+            <ul class="dl-list">
+          <li><a href="downloads/LIDAR_source_data.zip" download>All source data (ZIP)</a><span class="meta">264 KB</span></li>
+          <li><a href="downloads/data/Amplicon_lengths.csv" download>Amplicon_lengths.csv</a><span class="meta">3 KB</span></li>
+          <li><a href="downloads/data/BioRad_MIC_standard_curves.csv" download>BioRad_MIC_standard_curves.csv</a><span class="meta">8 KB</span></li>
+          <li><a href="downloads/data/Figure_8_51bp_derivatives.csv" download>Figure_8_51bp_derivatives.csv</a><span class="meta">39 KB</span></li>
+          <li><a href="downloads/data/Figure_8_melts.csv" download>Figure_8_melts.csv</a><span class="meta">270 KB</span></li>
+          <li><a href="downloads/data/Figure_8_standard_curves.csv" download>Figure_8_standard_curves.csv</a><span class="meta">2 KB</span></li>
+          <li><a href="downloads/data/Figure_8_summary.csv" download>Figure_8_summary.csv</a><span class="meta">2 KB</span></li>
+          <li><a href="downloads/data/Figure_8_well_data.csv" download>Figure_8_well_data.csv</a><span class="meta">93 KB</span></li>
+          <li><a href="downloads/data/Figure_S6c_RFU.csv" download>Figure_S6c_RFU.csv</a><span class="meta">165 KB</span></li>
+          <li><a href="downloads/data/Figure_S6c_channel_calls.csv" download>Figure_S6c_channel_calls.csv</a><span class="meta">18 KB</span></li>
+          <li><a href="downloads/data/Figure_S6c_check.csv" download>Figure_S6c_check.csv</a><span class="meta">5 KB</span></li>
+          <li><a href="downloads/data/Figure_S6c_threshold_audit.csv" download>Figure_S6c_threshold_audit.csv</a><span class="meta">21 KB</span></li>
+          <li><a href="downloads/data/HF_Spike_oligos.csv" download>HF_Spike_oligos.csv</a><span class="meta">1 KB</span></li>
+          <li><a href="downloads/data/HF_Spike_specificity_context.csv" download>HF_Spike_specificity_context.csv</a><span class="meta">1 KB</span></li>
+          <li><a href="downloads/data/Data_guide.md" target="_blank" rel="noopener">Data_guide.md</a><span class="meta">3 KB</span></li>
+          <li><a href="downloads/data/HF_Spike_RBD.fasta" download>HF_Spike_RBD.fasta</a><span class="meta">1 KB</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="links">
+      <div class="wrap">
+        <h2>Links</h2>
+        <div class="linkbar"><span data-links style="display:contents"></span></div>
+      </div>
+    </section>
+
+    <section id="cite">
+      <div class="wrap">
+        <h2>Cite this</h2>
+        <div class="cite">
+          <p id="citeText"></p>
+          <p class="doi" id="citeDoi"></p>
+          <button type="button" class="pill" id="copyCite">Copy citation</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Medicinal Genomics, Beverly, MA, USA · <a href="https://anandamide420.github.io/tym-3d-lidar-plate-viewer/" target="_blank" rel="noopener">3D LIDAR TYM plate viewer</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Figure preview"><button type="button" class="pill close">✕ Close</button><img id="lightboxImg" alt=""></div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="commentsDrawer" aria-label="Open Peer Review and Comments" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-title">Open Peer Review &amp; Comments</div>
+        <div class="drawer-sub">Backed by GitHub Discussions · sign in with GitHub to post</div>
+      </div>
+      <button type="button" class="drawer-close" id="closeComments">✕ Close</button>
+    </div>
+    <div class="drawer-body" id="giscusContainer"></div>
+  </aside>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

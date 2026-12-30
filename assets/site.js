@@ -61,7 +61,7 @@
       var a = document.createElement('a');
       a.href = 'https://doi.org/' + cfg.doi.replace(/^https?:\/\/doi\.org\//, '');
       a.target = '_blank'; a.rel = 'noopener';
-      a.textContent = 'doi:' + cfg.doi.replace(/^https?:\/\/doi\.org\//, '');
+      a.textContent = cfg.doi.replace(/^https?:\/\/doi\.org\//, '');
       doiEl.appendChild(document.createTextNode('DOI: '));
       doiEl.appendChild(a);
     } else {

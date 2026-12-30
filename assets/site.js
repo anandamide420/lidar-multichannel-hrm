@@ -125,6 +125,24 @@
   document.getElementById('closeComments').addEventListener('click', closeDrawer);
   backdrop.addEventListener('click', closeDrawer);
 
+  // ---- Analytics (GoatCounter; only when a code is set and the page is served online) ----
+  if (cfg.goatcounter && /^https?:$/.test(location.protocol) && !/^(localhost|127\.)/.test(location.hostname)) {
+    var gc = document.createElement('script');
+    gc.async = true;
+    gc.src = 'https://gc.zgo.at/count.js';
+    gc.setAttribute('data-goatcounter', 'https://' + cfg.goatcounter + '.goatcounter.com/count');
+    document.head.appendChild(gc);
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var href = a.getAttribute('href');
+      if (!/^(downloads|viewer)\//.test(href)) return;
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: 'click/' + href, title: a.textContent.trim(), event: true });
+      }
+    });
+  }
+
   // ---- Lightbox ----
   var lb = document.getElementById('lightbox');
   var lbImg = document.getElementById('lightboxImg');

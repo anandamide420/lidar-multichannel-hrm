@@ -21,6 +21,11 @@ window.LIDAR_SITE = {
   // Preprint / journal citation line (DOI is appended automatically).
   citation: "McKernan K, McKernan C, Kane B, Houde N, Carvalho J, Helbert Y. LIDAR enables multichannel high resolution melting and short amplicon quantification. Zenodo; 2027.",
 
+  // GoatCounter visitor analytics (free, cookie-free). Put the site code here,
+  // e.g. "lidar-hrm" for https://lidar-hrm.goatcounter.com. Leave "" to disable.
+  // Page views plus clicks on downloads and the viewer are counted.
+  goatcounter: "",
+
   // Giscus comments (backed by GitHub Discussions).
   // Giscus only works on a PUBLIC repository with Discussions enabled.
   // Keep enabled: false until the repo is public; then fill repoId/categoryId

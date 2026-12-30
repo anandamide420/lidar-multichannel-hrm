@@ -52,3 +52,7 @@ Static only, no build step. It works by opening `index.html` directly from disk 
 ## Source
 
 Built from the v8.55 review package (previously v8.51). Figures, captions, data and the viewer come from the v8.55 package unchanged; the downloadable manuscript and supplement PDFs are the clean `v8.55 (KM edits)` builds so the page abstract and PDFs match verbatim.
+
+## License
+
+This work is released under the MIT + No Capture License (MITNC-1.1), copyright (c) 2026 Medicinal Genomics. See [LICENSE](LICENSE). SPDX: `LicenseRef-MITNC-1.1`. Source-available, not OSI open source.

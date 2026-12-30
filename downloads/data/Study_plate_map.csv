@@ -1,0 +1,1197 @@
+Run,Viewer run or HF-Spike plate,Well,Template or control,Target,Instrument label or condition,Vaccine lot,Channels,Source,Ori product (bp),Ori reverse primer
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A1,gBlock,Ori,50,,"SYBR, CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A2,gBlock,Ori,60,,"SYBR, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A3,gBlock,Ori,70,,"SYBR, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A4,gBlock,Ori,80,,"SYBR, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A5,gBlock,Ori,90,,"SYBR, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A6,gBlock,Ori,100,,"SYBR, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A7,gBlock,Ori,150,,"SYBR, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A8,gBlock,Ori,200,,"SYBR, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A9,gBlock,Ori,250,,"SYBR, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A10,gBlock,Ori,300,,"SYBR, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A11,NTC,Ori,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,A12,NTC,Ori,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B1,Pfizer,Ori,50,FL8095,"SYBR, CY5, Quasar",Traces · provisional lot (operator recall),55,LIDAR_Ori_R_50
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B2,Pfizer,Ori,60,FL8095,"SYBR, CY5, Quasar",Traces · provisional lot (operator recall),65,LIDAR_Ori_R_60
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B3,Pfizer,Ori,70,FL8095,"SYBR, CY5, Quasar",Traces · provisional lot (operator recall),75,LIDAR_Ori_R_70
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B4,Pfizer,Ori,80,FL8095,"SYBR, CY5, Quasar",Traces · provisional lot (operator recall),85,LIDAR_Ori_R_80
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B5,Pfizer,Ori,90,FL8095,"SYBR, CY5, Quasar",Traces · provisional lot (operator recall),95,LIDAR_Ori_R_90
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B6,Pfizer,Ori,100,FL8095,"SYBR, CY5, Quasar",Traces · provisional lot (operator recall),105,LIDAR_Ori_R_100
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B7,Pfizer,Ori,150,FL8095,"SYBR, CY5, Quasar",Traces · provisional lot (operator recall),145,LIDAR_Ori_R_150
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B8,Pfizer,Ori,200,FL8095,"SYBR, CY5, Quasar",Traces · provisional lot (operator recall),197,LIDAR_Ori_R_200
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B9,Pfizer,Ori,250,FL8095,"SYBR, CY5, Quasar",Traces · provisional lot (operator recall),263,LIDAR_Ori_R_250
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B10,Pfizer,Ori,300,FL8095,"SYBR, CY5, Quasar",Traces · provisional lot (operator recall),311,LIDAR_Ori_R_300
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B11,NTC,Ori,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,B12,NTC,Ori,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C1,gBlock,Spike,50,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C2,gBlock,Spike,60,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C3,gBlock,Spike,70,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C4,gBlock,Spike,80,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C5,gBlock,Spike,90,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C6,gBlock,Spike,100,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C7,gBlock,Spike,150,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C8,gBlock,Spike,200,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C9,gBlock,Spike,250,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C10,gBlock,Spike,300,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C11,NTC,Spike,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,C12,NTC,Spike,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D1,Pfizer,Spike,50,FL8095,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D2,Pfizer,Spike,60,FL8095,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D3,Pfizer,Spike,70,FL8095,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D4,Pfizer,Spike,80,FL8095,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D5,Pfizer,Spike,90,FL8095,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D6,Pfizer,Spike,100,FL8095,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D7,Pfizer,Spike,150,FL8095,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D8,Pfizer,Spike,200,FL8095,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D9,Pfizer,Spike,250,FL8095,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D10,Pfizer,Spike,300,FL8095,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D11,NTC,Spike,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,D12,NTC,Spike,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E1,gBlock,Spike+Ori,50,,"CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E2,gBlock,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E3,gBlock,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E4,gBlock,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E5,gBlock,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E6,gBlock,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E7,gBlock,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E8,gBlock,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E9,gBlock,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E10,gBlock,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E11,NTC,Spike+Ori,,,"CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,E12,NTC,Spike+Ori,,,"CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F1,Pfizer,Spike+Ori,50,,"CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F2,Pfizer,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F3,Pfizer,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F4,Pfizer,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F5,Pfizer,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F6,Pfizer,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F7,Pfizer,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F8,Pfizer,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F9,Pfizer,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F10,Pfizer,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F11,NTC,Spike+Ori,,,"CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,F12,NTC,Spike+Ori,,,"CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G1,Moderna,Spike+Ori,50,,"CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G2,Moderna,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G3,Moderna,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G4,Moderna,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G5,Moderna,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G6,Moderna,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G7,Moderna,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G8,Moderna,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G9,Moderna,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G10,Moderna,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G11,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,G12,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H1,Moderna,Spike+Ori,50,,"SYBR, CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H2,Moderna,Spike+Ori,60,,"SYBR, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H3,Moderna,Spike+Ori,70,,"SYBR, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H4,Moderna,Spike+Ori,80,,"SYBR, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H5,Moderna,Spike+Ori,90,,"SYBR, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H6,Moderna,Spike+Ori,100,,"SYBR, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H7,Moderna,Spike+Ori,150,,"SYBR, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H8,Moderna,Spike+Ori,200,,"SYBR, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H9,Moderna,Spike+Ori,250,,"SYBR, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H10,Moderna,Spike+Ori,300,,"SYBR, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H11,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces,,
+1,CY5_Q705_Plex / Direct SYBR LIDAR Spike Ori mixed 6 with M P Vax,H12,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces,,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A1,gBlock,Ori,50,,"SYBR, CY5, Quasar",Traces (corrected orientation),55,LIDAR_Ori_R_50
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A2,gBlock,Ori,60,,"SYBR, CY5, Quasar",Traces (corrected orientation),65,LIDAR_Ori_R_60
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A3,gBlock,Ori,70,,"SYBR, CY5, Quasar",Traces (corrected orientation),75,LIDAR_Ori_R_70
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A4,gBlock,Ori,80,,"SYBR, CY5, Quasar",Traces (corrected orientation),85,LIDAR_Ori_R_80
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A5,gBlock,Ori,90,,"SYBR, CY5, Quasar",Traces (corrected orientation),95,LIDAR_Ori_R_90
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A6,gBlock,Ori,100,,"SYBR, CY5, Quasar",Traces (corrected orientation),105,LIDAR_Ori_R_100
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A7,gBlock,Ori,150,,"SYBR, CY5, Quasar",Traces (corrected orientation),145,LIDAR_Ori_R_150
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A8,gBlock,Ori,200,,"SYBR, CY5, Quasar",Traces (corrected orientation),197,LIDAR_Ori_R_200
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A9,gBlock,Ori,250,,"SYBR, CY5, Quasar",Traces (corrected orientation),263,LIDAR_Ori_R_250
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A10,gBlock,Ori,300,,"SYBR, CY5, Quasar",Traces (corrected orientation),311,LIDAR_Ori_R_300
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A11,NTC,Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,A12,NTC,Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B1,Pfizer,Ori,50,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation) · provisional lot (operator recall),55,LIDAR_Ori_R_50
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B2,Pfizer,Ori,60,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation) · provisional lot (operator recall),65,LIDAR_Ori_R_60
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B3,Pfizer,Ori,70,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation) · provisional lot (operator recall),75,LIDAR_Ori_R_70
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B4,Pfizer,Ori,80,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation) · provisional lot (operator recall),85,LIDAR_Ori_R_80
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B5,Pfizer,Ori,90,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation) · provisional lot (operator recall),95,LIDAR_Ori_R_90
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B6,Pfizer,Ori,100,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation) · provisional lot (operator recall),105,LIDAR_Ori_R_100
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B7,Pfizer,Ori,150,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation) · provisional lot (operator recall),145,LIDAR_Ori_R_150
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B8,Pfizer,Ori,200,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation) · provisional lot (operator recall),197,LIDAR_Ori_R_200
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B9,Pfizer,Ori,250,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation) · provisional lot (operator recall),263,LIDAR_Ori_R_250
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B10,Pfizer,Ori,300,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation) · provisional lot (operator recall),311,LIDAR_Ori_R_300
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B11,NTC,Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,B12,NTC,Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C1,gBlock,Spike,50,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C2,gBlock,Spike,60,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C3,gBlock,Spike,70,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C4,gBlock,Spike,80,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C5,gBlock,Spike,90,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C6,gBlock,Spike,100,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C7,gBlock,Spike,150,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C8,gBlock,Spike,200,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C9,gBlock,Spike,250,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C10,gBlock,Spike,300,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C11,NTC,Spike,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,C12,NTC,Spike,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D1,Pfizer,Spike,50,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D2,Pfizer,Spike,60,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D3,Pfizer,Spike,70,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D4,Pfizer,Spike,80,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D5,Pfizer,Spike,90,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D6,Pfizer,Spike,100,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D7,Pfizer,Spike,150,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D8,Pfizer,Spike,200,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D9,Pfizer,Spike,250,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D10,Pfizer,Spike,300,FL8095,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D11,NTC,Spike,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,D12,NTC,Spike,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E1,gBlock,Spike+Ori,50,,"SYBR, CY5, Quasar",Traces (corrected orientation),55,LIDAR_Ori_R_50
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E2,gBlock,Spike+Ori,60,,"SYBR, CY5, Quasar",Traces (corrected orientation),65,LIDAR_Ori_R_60
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E3,gBlock,Spike+Ori,70,,"SYBR, CY5, Quasar",Traces (corrected orientation),75,LIDAR_Ori_R_70
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E4,gBlock,Spike+Ori,80,,"SYBR, CY5, Quasar",Traces (corrected orientation),85,LIDAR_Ori_R_80
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E5,gBlock,Spike+Ori,90,,"SYBR, CY5, Quasar",Traces (corrected orientation),95,LIDAR_Ori_R_90
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E6,gBlock,Spike+Ori,100,,"SYBR, CY5, Quasar",Traces (corrected orientation),105,LIDAR_Ori_R_100
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E7,gBlock,Spike+Ori,150,,"SYBR, CY5, Quasar",Traces (corrected orientation),145,LIDAR_Ori_R_150
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E8,gBlock,Spike+Ori,200,,"SYBR, CY5, Quasar",Traces (corrected orientation),197,LIDAR_Ori_R_200
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E9,gBlock,Spike+Ori,250,,"SYBR, CY5, Quasar",Traces (corrected orientation),263,LIDAR_Ori_R_250
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E10,gBlock,Spike+Ori,300,,"SYBR, CY5, Quasar",Traces (corrected orientation),311,LIDAR_Ori_R_300
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E11,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,E12,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F1,Pfizer,Spike+Ori,50,,"SYBR, CY5, Quasar",Traces (corrected orientation),55,LIDAR_Ori_R_50
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F2,Pfizer,Spike+Ori,60,,"SYBR, CY5, Quasar",Traces (corrected orientation),65,LIDAR_Ori_R_60
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F3,Pfizer,Spike+Ori,70,,"SYBR, CY5, Quasar",Traces (corrected orientation),75,LIDAR_Ori_R_70
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F4,Pfizer,Spike+Ori,80,,"SYBR, CY5, Quasar",Traces (corrected orientation),85,LIDAR_Ori_R_80
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F5,Pfizer,Spike+Ori,90,,"SYBR, CY5, Quasar",Traces (corrected orientation),95,LIDAR_Ori_R_90
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F6,Pfizer,Spike+Ori,100,,"SYBR, CY5, Quasar",Traces (corrected orientation),105,LIDAR_Ori_R_100
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F7,Pfizer,Spike+Ori,150,,"SYBR, CY5, Quasar",Traces (corrected orientation),145,LIDAR_Ori_R_150
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F8,Pfizer,Spike+Ori,200,,"SYBR, CY5, Quasar",Traces (corrected orientation),197,LIDAR_Ori_R_200
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F9,Pfizer,Spike+Ori,250,,"SYBR, CY5, Quasar",Traces (corrected orientation),263,LIDAR_Ori_R_250
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F10,Pfizer,Spike+Ori,300,,"SYBR, CY5, Quasar",Traces (corrected orientation),311,LIDAR_Ori_R_300
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F11,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,F12,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G1,Moderna,Spike+Ori,50,,"SYBR, CY5, Quasar",Traces (corrected orientation),55,LIDAR_Ori_R_50
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G2,Moderna,Spike+Ori,60,,"SYBR, CY5, Quasar",Traces (corrected orientation),65,LIDAR_Ori_R_60
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G3,Moderna,Spike+Ori,70,,"SYBR, CY5, Quasar",Traces (corrected orientation),75,LIDAR_Ori_R_70
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G4,Moderna,Spike+Ori,80,,"SYBR, CY5, Quasar",Traces (corrected orientation),85,LIDAR_Ori_R_80
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G5,Moderna,Spike+Ori,90,,"SYBR, CY5, Quasar",Traces (corrected orientation),95,LIDAR_Ori_R_90
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G6,Moderna,Spike+Ori,100,,"SYBR, CY5, Quasar",Traces (corrected orientation),105,LIDAR_Ori_R_100
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G7,Moderna,Spike+Ori,150,,"SYBR, CY5, Quasar",Traces (corrected orientation),145,LIDAR_Ori_R_150
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G8,Moderna,Spike+Ori,200,,"SYBR, CY5, Quasar",Traces (corrected orientation),197,LIDAR_Ori_R_200
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G9,Moderna,Spike+Ori,250,,"SYBR, CY5, Quasar",Traces (corrected orientation),263,LIDAR_Ori_R_250
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G10,Moderna,Spike+Ori,300,,"SYBR, CY5, Quasar",Traces (corrected orientation),311,LIDAR_Ori_R_300
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G11,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,G12,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H1,Moderna,Spike+Ori,50,,"SYBR, CY5, Quasar",Traces (corrected orientation),55,LIDAR_Ori_R_50
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H2,Moderna,Spike+Ori,60,,"SYBR, CY5, Quasar",Traces (corrected orientation),65,LIDAR_Ori_R_60
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H3,Moderna,Spike+Ori,70,,"SYBR, CY5, Quasar",Traces (corrected orientation),75,LIDAR_Ori_R_70
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H4,Moderna,Spike+Ori,80,,"SYBR, CY5, Quasar",Traces (corrected orientation),85,LIDAR_Ori_R_80
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H5,Moderna,Spike+Ori,90,,"SYBR, CY5, Quasar",Traces (corrected orientation),95,LIDAR_Ori_R_90
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H6,Moderna,Spike+Ori,100,,"SYBR, CY5, Quasar",Traces (corrected orientation),105,LIDAR_Ori_R_100
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H7,Moderna,Spike+Ori,150,,"SYBR, CY5, Quasar",Traces (corrected orientation),145,LIDAR_Ori_R_150
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H8,Moderna,Spike+Ori,200,,"SYBR, CY5, Quasar",Traces (corrected orientation),197,LIDAR_Ori_R_200
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H9,Moderna,Spike+Ori,250,,"SYBR, CY5, Quasar",Traces (corrected orientation),263,LIDAR_Ori_R_250
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H10,Moderna,Spike+Ori,300,,"SYBR, CY5, Quasar",Traces (corrected orientation),311,LIDAR_Ori_R_300
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H11,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+2,Direct SYBR LIDAR Spike Ori mixed 7 with M P Vax,H12,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces (corrected orientation),,
+3,Standard curve — SYBR + Q705 on Ori (6-log),A1,gBlock,Ori,50,,"SYBR, Quasar",Traces,55,LIDAR_Ori_R_50
+3,Standard curve — SYBR + Q705 on Ori (6-log),A2,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+3,Standard curve — SYBR + Q705 on Ori (6-log),A3,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+3,Standard curve — SYBR + Q705 on Ori (6-log),A4,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+3,Standard curve — SYBR + Q705 on Ori (6-log),A5,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+3,Standard curve — SYBR + Q705 on Ori (6-log),A6,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+3,Standard curve — SYBR + Q705 on Ori (6-log),A7,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+3,Standard curve — SYBR + Q705 on Ori (6-log),A8,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+3,Standard curve — SYBR + Q705 on Ori (6-log),A9,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+3,Standard curve — SYBR + Q705 on Ori (6-log),A10,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+3,Standard curve — SYBR + Q705 on Ori (6-log),B1,gBlock,Ori,50,,"SYBR, Quasar",Traces,55,LIDAR_Ori_R_50
+3,Standard curve — SYBR + Q705 on Ori (6-log),B2,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+3,Standard curve — SYBR + Q705 on Ori (6-log),B3,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+3,Standard curve — SYBR + Q705 on Ori (6-log),B4,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+3,Standard curve — SYBR + Q705 on Ori (6-log),B5,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+3,Standard curve — SYBR + Q705 on Ori (6-log),B6,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+3,Standard curve — SYBR + Q705 on Ori (6-log),B7,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+3,Standard curve — SYBR + Q705 on Ori (6-log),B8,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+3,Standard curve — SYBR + Q705 on Ori (6-log),B9,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+3,Standard curve — SYBR + Q705 on Ori (6-log),B10,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+3,Standard curve — SYBR + Q705 on Ori (6-log),C1,gBlock,Ori,50,,"SYBR, Quasar",Traces,55,LIDAR_Ori_R_50
+3,Standard curve — SYBR + Q705 on Ori (6-log),C2,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+3,Standard curve — SYBR + Q705 on Ori (6-log),C3,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+3,Standard curve — SYBR + Q705 on Ori (6-log),C4,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+3,Standard curve — SYBR + Q705 on Ori (6-log),C5,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+3,Standard curve — SYBR + Q705 on Ori (6-log),C6,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+3,Standard curve — SYBR + Q705 on Ori (6-log),C7,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+3,Standard curve — SYBR + Q705 on Ori (6-log),C8,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+3,Standard curve — SYBR + Q705 on Ori (6-log),C9,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+3,Standard curve — SYBR + Q705 on Ori (6-log),C10,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+3,Standard curve — SYBR + Q705 on Ori (6-log),D1,gBlock,Ori,50,,"SYBR, Quasar",Traces,55,LIDAR_Ori_R_50
+3,Standard curve — SYBR + Q705 on Ori (6-log),D2,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+3,Standard curve — SYBR + Q705 on Ori (6-log),D3,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+3,Standard curve — SYBR + Q705 on Ori (6-log),D4,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+3,Standard curve — SYBR + Q705 on Ori (6-log),D5,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+3,Standard curve — SYBR + Q705 on Ori (6-log),D6,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+3,Standard curve — SYBR + Q705 on Ori (6-log),D7,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+3,Standard curve — SYBR + Q705 on Ori (6-log),D8,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+3,Standard curve — SYBR + Q705 on Ori (6-log),D9,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+3,Standard curve — SYBR + Q705 on Ori (6-log),D10,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+3,Standard curve — SYBR + Q705 on Ori (6-log),E1,gBlock,Ori,50,,"SYBR, Quasar",Traces,55,LIDAR_Ori_R_50
+3,Standard curve — SYBR + Q705 on Ori (6-log),E2,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+3,Standard curve — SYBR + Q705 on Ori (6-log),E3,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+3,Standard curve — SYBR + Q705 on Ori (6-log),E4,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+3,Standard curve — SYBR + Q705 on Ori (6-log),E5,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+3,Standard curve — SYBR + Q705 on Ori (6-log),E6,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+3,Standard curve — SYBR + Q705 on Ori (6-log),E7,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+3,Standard curve — SYBR + Q705 on Ori (6-log),E8,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+3,Standard curve — SYBR + Q705 on Ori (6-log),E9,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+3,Standard curve — SYBR + Q705 on Ori (6-log),E10,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+3,Standard curve — SYBR + Q705 on Ori (6-log),F1,gBlock,Ori,50,,"SYBR, Quasar",Traces,55,LIDAR_Ori_R_50
+3,Standard curve — SYBR + Q705 on Ori (6-log),F2,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+3,Standard curve — SYBR + Q705 on Ori (6-log),F3,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+3,Standard curve — SYBR + Q705 on Ori (6-log),F4,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+3,Standard curve — SYBR + Q705 on Ori (6-log),F5,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+3,Standard curve — SYBR + Q705 on Ori (6-log),F6,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+3,Standard curve — SYBR + Q705 on Ori (6-log),F7,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+3,Standard curve — SYBR + Q705 on Ori (6-log),F8,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+3,Standard curve — SYBR + Q705 on Ori (6-log),F9,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+3,Standard curve — SYBR + Q705 on Ori (6-log),F10,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+3,Standard curve — SYBR + Q705 on Ori (6-log),G1,NTC,Ori,50,,"SYBR, Quasar",Traces,55,LIDAR_Ori_R_50
+3,Standard curve — SYBR + Q705 on Ori (6-log),G2,NTC,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+3,Standard curve — SYBR + Q705 on Ori (6-log),G3,NTC,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+3,Standard curve — SYBR + Q705 on Ori (6-log),G4,NTC,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+3,Standard curve — SYBR + Q705 on Ori (6-log),G5,NTC,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+3,Standard curve — SYBR + Q705 on Ori (6-log),G6,NTC,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+3,Standard curve — SYBR + Q705 on Ori (6-log),G7,NTC,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+3,Standard curve — SYBR + Q705 on Ori (6-log),G8,NTC,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+3,Standard curve — SYBR + Q705 on Ori (6-log),G9,NTC,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+3,Standard curve — SYBR + Q705 on Ori (6-log),G10,NTC,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+4,Standard curve — SYBR + Cy5 on Spike (6-log),A1,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),A2,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),A3,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),A4,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),A5,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),A6,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),A7,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),A8,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),A9,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),A10,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),B1,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),B2,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),B3,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),B4,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),B5,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),B6,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),B7,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),B8,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),B9,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),B10,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),C1,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),C2,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),C3,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),C4,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),C5,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),C6,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),C7,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),C8,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),C9,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),C10,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),D1,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),D2,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),D3,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),D4,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),D5,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),D6,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),D7,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),D8,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),D9,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),D10,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),E1,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),E2,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),E3,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),E4,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),E5,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),E6,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),E7,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),E8,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),E9,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),E10,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),F1,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),F2,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),F3,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),F4,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),F5,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),F6,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),F7,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),F8,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),F9,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),F10,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),G1,NTC,Spike,50,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),G2,NTC,Spike,60,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),G3,NTC,Spike,70,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),G4,NTC,Spike,80,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),G5,NTC,Spike,90,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),G6,NTC,Spike,100,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),G7,NTC,Spike,150,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),G8,NTC,Spike,200,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),G9,NTC,Spike,250,,"SYBR, CY5",Traces,,
+4,Standard curve — SYBR + Cy5 on Spike (6-log),G10,NTC,Spike,300,,"SYBR, CY5",Traces,,
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),A1,gBlock,Spike+Ori,50,,"CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),A2,gBlock,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),A3,gBlock,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),A4,gBlock,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),A5,gBlock,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),A6,gBlock,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),A7,gBlock,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),A8,gBlock,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),A9,gBlock,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),A10,gBlock,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),B1,gBlock,Spike+Ori,50,,"CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),B2,gBlock,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),B3,gBlock,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),B4,gBlock,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),B5,gBlock,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),B6,gBlock,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),B7,gBlock,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),B8,gBlock,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),B9,gBlock,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),B10,gBlock,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),C1,gBlock,Spike+Ori,50,,"CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),C2,gBlock,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),C3,gBlock,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),C4,gBlock,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),C5,gBlock,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),C6,gBlock,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),C7,gBlock,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),C8,gBlock,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),C9,gBlock,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),C10,gBlock,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),D1,gBlock,Spike+Ori,50,,"CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),D2,gBlock,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),D3,gBlock,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),D4,gBlock,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),D5,gBlock,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),D6,gBlock,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),D7,gBlock,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),D8,gBlock,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),D9,gBlock,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),D10,gBlock,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),E1,gBlock,Spike+Ori,50,,"CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),E2,gBlock,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),E3,gBlock,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),E4,gBlock,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),E5,gBlock,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),E6,gBlock,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),E7,gBlock,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),E8,gBlock,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),E9,gBlock,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),E10,gBlock,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),F1,gBlock,Spike+Ori,50,,"CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),F2,gBlock,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),F3,gBlock,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),F4,gBlock,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),F5,gBlock,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),F6,gBlock,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),F7,gBlock,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),F8,gBlock,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),F9,gBlock,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),F10,gBlock,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),G1,NTC,Spike+Ori,50,,"CY5, Quasar",Traces,55,LIDAR_Ori_R_50
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),G2,NTC,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),G3,NTC,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),G4,NTC,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),G5,NTC,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),G6,NTC,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),G7,NTC,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),G8,NTC,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),G9,NTC,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+5,Standard curve — Cy5 + Q705 dual LIDAR (6-log),G10,NTC,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,A1,gBlock,Spike+Ori,50,,"CY5, Quasar, FAM, SUN",Traces,55,LIDAR_Ori_R_50
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,A2,gBlock,Spike+Ori,60,,"CY5, Quasar, FAM, SUN",Traces,65,LIDAR_Ori_R_60
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,A3,gBlock,Spike+Ori,70,,"CY5, Quasar, FAM, SUN",Traces,75,LIDAR_Ori_R_70
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,A4,gBlock,Spike+Ori,80,,"CY5, Quasar, FAM, SUN",Traces,85,LIDAR_Ori_R_80
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,A5,gBlock,Spike+Ori,90,,"CY5, Quasar, FAM, SUN",Traces,95,LIDAR_Ori_R_90
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,A6,gBlock,Spike+Ori,100,,"CY5, Quasar, FAM, SUN",Traces,105,LIDAR_Ori_R_100
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,A7,gBlock,Spike+Ori,150,,"CY5, Quasar, FAM, SUN",Traces,145,LIDAR_Ori_R_150
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,A8,gBlock,Spike+Ori,200,,"CY5, Quasar, FAM, SUN",Traces,197,LIDAR_Ori_R_200
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,A9,gBlock,Spike+Ori,250,,"CY5, Quasar, FAM, SUN",Traces,263,LIDAR_Ori_R_250
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,A10,gBlock,Spike+Ori,300,,"CY5, Quasar, FAM, SUN",Traces,311,LIDAR_Ori_R_300
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,B1,gBlock,Spike+Ori,50,,"CY5, Quasar, FAM, SUN",Traces,55,LIDAR_Ori_R_50
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,B2,gBlock,Spike+Ori,60,,"CY5, Quasar, FAM, SUN",Traces,65,LIDAR_Ori_R_60
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,B3,gBlock,Spike+Ori,70,,"CY5, Quasar, FAM, SUN",Traces,75,LIDAR_Ori_R_70
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,B4,gBlock,Spike+Ori,80,,"CY5, Quasar, FAM, SUN",Traces,85,LIDAR_Ori_R_80
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,B5,gBlock,Spike+Ori,90,,"CY5, Quasar, FAM, SUN",Traces,95,LIDAR_Ori_R_90
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,B6,gBlock,Spike+Ori,100,,"CY5, Quasar, FAM, SUN",Traces,105,LIDAR_Ori_R_100
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,B7,gBlock,Spike+Ori,150,,"CY5, Quasar, FAM, SUN",Traces,145,LIDAR_Ori_R_150
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,B8,gBlock,Spike+Ori,200,,"CY5, Quasar, FAM, SUN",Traces,197,LIDAR_Ori_R_200
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,B9,gBlock,Spike+Ori,250,,"CY5, Quasar, FAM, SUN",Traces,263,LIDAR_Ori_R_250
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,B10,gBlock,Spike+Ori,300,,"CY5, Quasar, FAM, SUN",Traces,311,LIDAR_Ori_R_300
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,C1,gBlock,Spike+Ori,50,,"CY5, Quasar, FAM, SUN",Traces,55,LIDAR_Ori_R_50
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,C2,gBlock,Spike+Ori,60,,"CY5, Quasar, FAM, SUN",Traces,65,LIDAR_Ori_R_60
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,C3,gBlock,Spike+Ori,70,,"CY5, Quasar, FAM, SUN",Traces,75,LIDAR_Ori_R_70
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,C4,gBlock,Spike+Ori,80,,"CY5, Quasar, FAM, SUN",Traces,85,LIDAR_Ori_R_80
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,C5,gBlock,Spike+Ori,90,,"CY5, Quasar, FAM, SUN",Traces,95,LIDAR_Ori_R_90
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,C6,gBlock,Spike+Ori,100,,"CY5, Quasar, FAM, SUN",Traces,105,LIDAR_Ori_R_100
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,C7,gBlock,Spike+Ori,150,,"CY5, Quasar, FAM, SUN",Traces,145,LIDAR_Ori_R_150
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,C8,gBlock,Spike+Ori,200,,"CY5, Quasar, FAM, SUN",Traces,197,LIDAR_Ori_R_200
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,C9,gBlock,Spike+Ori,250,,"CY5, Quasar, FAM, SUN",Traces,263,LIDAR_Ori_R_250
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,C10,gBlock,Spike+Ori,300,,"CY5, Quasar, FAM, SUN",Traces,311,LIDAR_Ori_R_300
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,D1,gBlock,Spike+Ori,50,,"CY5, Quasar, FAM, SUN",Traces,55,LIDAR_Ori_R_50
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,D2,gBlock,Spike+Ori,60,,"CY5, Quasar, FAM, SUN",Traces,65,LIDAR_Ori_R_60
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,D3,gBlock,Spike+Ori,70,,"CY5, Quasar, FAM, SUN",Traces,75,LIDAR_Ori_R_70
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,D4,gBlock,Spike+Ori,80,,"CY5, Quasar, FAM, SUN",Traces,85,LIDAR_Ori_R_80
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,D5,gBlock,Spike+Ori,90,,"CY5, Quasar, FAM, SUN",Traces,95,LIDAR_Ori_R_90
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,D6,gBlock,Spike+Ori,100,,"CY5, Quasar, FAM, SUN",Traces,105,LIDAR_Ori_R_100
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,D7,gBlock,Spike+Ori,150,,"CY5, Quasar, FAM, SUN",Traces,145,LIDAR_Ori_R_150
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,D8,gBlock,Spike+Ori,200,,"CY5, Quasar, FAM, SUN",Traces,197,LIDAR_Ori_R_200
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,D9,gBlock,Spike+Ori,250,,"CY5, Quasar, FAM, SUN",Traces,263,LIDAR_Ori_R_250
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,D10,gBlock,Spike+Ori,300,,"CY5, Quasar, FAM, SUN",Traces,311,LIDAR_Ori_R_300
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,E1,gBlock,Spike+Ori,50,,"CY5, Quasar, FAM, SUN",Traces,55,LIDAR_Ori_R_50
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,E2,gBlock,Spike+Ori,60,,"CY5, Quasar, FAM, SUN",Traces,65,LIDAR_Ori_R_60
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,E3,gBlock,Spike+Ori,70,,"CY5, Quasar, FAM, SUN",Traces,75,LIDAR_Ori_R_70
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,E4,gBlock,Spike+Ori,80,,"CY5, Quasar, FAM, SUN",Traces,85,LIDAR_Ori_R_80
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,E5,gBlock,Spike+Ori,90,,"CY5, Quasar, FAM, SUN",Traces,95,LIDAR_Ori_R_90
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,E6,gBlock,Spike+Ori,100,,"CY5, Quasar, FAM, SUN",Traces,105,LIDAR_Ori_R_100
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,E7,gBlock,Spike+Ori,150,,"CY5, Quasar, FAM, SUN",Traces,145,LIDAR_Ori_R_150
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,E8,gBlock,Spike+Ori,200,,"CY5, Quasar, FAM, SUN",Traces,197,LIDAR_Ori_R_200
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,E9,gBlock,Spike+Ori,250,,"CY5, Quasar, FAM, SUN",Traces,263,LIDAR_Ori_R_250
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,E10,gBlock,Spike+Ori,300,,"CY5, Quasar, FAM, SUN",Traces,311,LIDAR_Ori_R_300
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,F1,gBlock,Spike+Ori,50,,"CY5, Quasar, FAM, SUN",Traces,55,LIDAR_Ori_R_50
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,F2,gBlock,Spike+Ori,60,,"CY5, Quasar, FAM, SUN",Traces,65,LIDAR_Ori_R_60
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,F3,gBlock,Spike+Ori,70,,"CY5, Quasar, FAM, SUN",Traces,75,LIDAR_Ori_R_70
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,F4,gBlock,Spike+Ori,80,,"CY5, Quasar, FAM, SUN",Traces,85,LIDAR_Ori_R_80
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,F5,gBlock,Spike+Ori,90,,"CY5, Quasar, FAM, SUN",Traces,95,LIDAR_Ori_R_90
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,F6,gBlock,Spike+Ori,100,,"CY5, Quasar, FAM, SUN",Traces,105,LIDAR_Ori_R_100
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,F7,gBlock,Spike+Ori,150,,"CY5, Quasar, FAM, SUN",Traces,145,LIDAR_Ori_R_150
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,F8,gBlock,Spike+Ori,200,,"CY5, Quasar, FAM, SUN",Traces,197,LIDAR_Ori_R_200
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,F9,gBlock,Spike+Ori,250,,"CY5, Quasar, FAM, SUN",Traces,263,LIDAR_Ori_R_250
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,F10,gBlock,Spike+Ori,300,,"CY5, Quasar, FAM, SUN",Traces,311,LIDAR_Ori_R_300
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,G1,NTC,Spike+Ori,50,,"CY5, Quasar, FAM, SUN",Traces,55,LIDAR_Ori_R_50
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,G2,NTC,Spike+Ori,60,,"CY5, Quasar, FAM, SUN",Traces,65,LIDAR_Ori_R_60
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,G3,NTC,Spike+Ori,70,,"CY5, Quasar, FAM, SUN",Traces,75,LIDAR_Ori_R_70
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,G4,NTC,Spike+Ori,80,,"CY5, Quasar, FAM, SUN",Traces,85,LIDAR_Ori_R_80
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,G5,NTC,Spike+Ori,90,,"CY5, Quasar, FAM, SUN",Traces,95,LIDAR_Ori_R_90
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,G6,NTC,Spike+Ori,100,,"CY5, Quasar, FAM, SUN",Traces,105,LIDAR_Ori_R_100
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,G7,NTC,Spike+Ori,150,,"CY5, Quasar, FAM, SUN",Traces,145,LIDAR_Ori_R_150
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,G8,NTC,Spike+Ori,200,,"CY5, Quasar, FAM, SUN",Traces,197,LIDAR_Ori_R_200
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,G9,NTC,Spike+Ori,250,,"CY5, Quasar, FAM, SUN",Traces,263,LIDAR_Ori_R_250
+6,Standard curve — 4-plex: Cy5 + Q705 probers with FAM + HEX TaqMan,G10,NTC,Spike+Ori,300,,"CY5, Quasar, FAM, SUN",Traces,311,LIDAR_Ori_R_300
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A1,gBlock,Ori,40,,"SYBR, CY5, Quasar",Traces,45,Pfizer_Ori_45
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A2,gBlock,Ori,50,,"SYBR, CY5, Quasar",Traces,48,Moderna_Ori_48
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A3,gBlock,Ori,60,,"SYBR, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A4,gBlock,Ori,70,,"SYBR, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A5,gBlock,Ori,80,,"SYBR, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A6,gBlock,Ori,90,,"SYBR, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A7,gBlock,Ori,100,,"SYBR, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A8,gBlock,Ori,150,,"SYBR, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A9,gBlock,Ori,200,,"SYBR, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A10,gBlock,Ori,250,,"SYBR, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A11,gBlock,Ori,300,,"SYBR, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",A12,NTC,Ori,,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B1,gBlock,Spike,40,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B2,gBlock,Spike,50,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B3,gBlock,Spike,60,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B4,gBlock,Spike,70,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B5,gBlock,Spike,80,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B6,gBlock,Spike,90,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B7,gBlock,Spike,100,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B8,gBlock,Spike,150,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B9,gBlock,Spike,200,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B10,gBlock,Spike,250,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B11,gBlock,Spike,300,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",B12,NTC,Spike,,,"SYBR, CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C1,Pfizer-gBlock,Spike+Ori,40,,"CY5, Quasar",Traces,45,Pfizer_Ori_45
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C2,Pfizer-gBlock,Spike+Ori,50,,"CY5, Quasar",Traces,48,Moderna_Ori_48
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C3,Pfizer-gBlock,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C4,Pfizer-gBlock,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C5,Pfizer-gBlock,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C6,Pfizer-gBlock,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C7,Pfizer-gBlock,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C8,Pfizer-gBlock,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C9,Pfizer-gBlock,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C10,Pfizer-gBlock,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C11,Pfizer-gBlock,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",C12,NTC,Spike+Ori,,,"CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D1,Pfizer,Spike+Ori,40,,"CY5, Quasar",Traces,45,Pfizer_Ori_45
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D2,Pfizer,Spike+Ori,50,,"CY5, Quasar",Traces,48,Moderna_Ori_48
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D3,Pfizer,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D4,Pfizer,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D5,Pfizer,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D6,Pfizer,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D7,Pfizer,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D8,Pfizer,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D9,Pfizer,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D10,Pfizer,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D11,Pfizer,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",D12,NTC,Spike+Ori,,,"CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E1,Moderna,Spike+Ori,40,,"CY5, Quasar",Traces,45,Pfizer_Ori_45
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E2,Moderna,Spike+Ori,50,,"CY5, Quasar",Traces,48,Moderna_Ori_48
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E3,Moderna,Spike+Ori,60,,"CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E4,Moderna,Spike+Ori,70,,"CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E5,Moderna,Spike+Ori,80,,"CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E6,Moderna,Spike+Ori,90,,"CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E7,Moderna,Spike+Ori,100,,"CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E8,Moderna,Spike+Ori,150,,"CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E9,Moderna,Spike+Ori,200,,"CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E10,Moderna,Spike+Ori,250,,"CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E11,Moderna,Spike+Ori,300,,"CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",E12,NTC,Spike+Ori,,,"CY5, Quasar",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F1,Moderna-gBlock,Spike,40,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F2,Moderna-gBlock,Spike,50,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F3,Moderna-gBlock,Spike,60,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F4,Moderna-gBlock,Spike,70,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F5,Moderna-gBlock,Spike,80,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F6,Moderna-gBlock,Spike,90,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F7,Moderna-gBlock,Spike,100,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F8,Moderna-gBlock,Spike,150,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F9,Moderna-gBlock,Spike,200,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F10,Moderna-gBlock,Spike,250,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F11,Moderna-gBlock,Spike,300,,"SYBR, CY5",Traces,,
+7,"11 amplicon panel, LyoLUNA heat-killed — with matched Moderna Spike gBlock",F12,NTC,Spike,,,"SYBR, CY5",Traces,,
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A1,gBlock,Ori,40,,"SYBR, Quasar",Traces,45,Pfizer_Ori_45
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A2,gBlock,Ori,50,,"SYBR, Quasar",Traces,48,Moderna_Ori_48
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A3,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A4,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A5,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A6,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A7,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A8,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A9,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A10,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",A11,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B1,gBlock,Ori,40,,"SYBR, Quasar",Traces,45,Pfizer_Ori_45
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B2,gBlock,Ori,50,,"SYBR, Quasar",Traces,48,Moderna_Ori_48
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B3,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B4,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B5,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B6,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B7,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B8,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B9,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B10,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",B11,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C1,gBlock,Ori,40,,"SYBR, Quasar",Traces,45,Pfizer_Ori_45
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C2,gBlock,Ori,50,,"SYBR, Quasar",Traces,48,Moderna_Ori_48
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C3,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C4,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C5,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C6,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C7,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C8,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C9,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C10,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",C11,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D1,gBlock,Ori,40,,"SYBR, Quasar",Traces,45,Pfizer_Ori_45
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D2,gBlock,Ori,50,,"SYBR, Quasar",Traces,48,Moderna_Ori_48
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D3,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D4,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D5,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D6,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D7,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D8,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D9,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D10,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",D11,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E1,gBlock,Ori,40,,"SYBR, Quasar",Traces,45,Pfizer_Ori_45
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E2,gBlock,Ori,50,,"SYBR, Quasar",Traces,48,Moderna_Ori_48
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E3,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E4,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E5,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E6,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E7,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E8,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E9,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E10,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",E11,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F1,gBlock,Ori,40,,"SYBR, Quasar",Traces,45,Pfizer_Ori_45
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F2,gBlock,Ori,50,,"SYBR, Quasar",Traces,48,Moderna_Ori_48
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F3,gBlock,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F4,gBlock,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F5,gBlock,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F6,gBlock,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F7,gBlock,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F8,gBlock,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F9,gBlock,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F10,gBlock,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",F11,gBlock,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G1,NTC,Ori,40,,"SYBR, Quasar",Traces,45,Pfizer_Ori_45
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G2,NTC,Ori,50,,"SYBR, Quasar",Traces,48,Moderna_Ori_48
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G3,NTC,Ori,60,,"SYBR, Quasar",Traces,65,LIDAR_Ori_R_60
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G4,NTC,Ori,70,,"SYBR, Quasar",Traces,75,LIDAR_Ori_R_70
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G5,NTC,Ori,80,,"SYBR, Quasar",Traces,85,LIDAR_Ori_R_80
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G6,NTC,Ori,90,,"SYBR, Quasar",Traces,95,LIDAR_Ori_R_90
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G7,NTC,Ori,100,,"SYBR, Quasar",Traces,105,LIDAR_Ori_R_100
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G8,NTC,Ori,150,,"SYBR, Quasar",Traces,145,LIDAR_Ori_R_150
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G9,NTC,Ori,200,,"SYBR, Quasar",Traces,197,LIDAR_Ori_R_200
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G10,NTC,Ori,250,,"SYBR, Quasar",Traces,263,LIDAR_Ori_R_250
+8,"Standard curve — SYBR + Q705 on Ori, 40–300 bp (6-point, 2.3e6→23 copies/µL)",G11,NTC,Ori,300,,"SYBR, Quasar",Traces,311,LIDAR_Ori_R_300
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A1,Pfizer,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A2,Pfizer,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A3,Pfizer,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A4,Pfizer,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A5,Pfizer,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A6,Pfizer,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A7,Pfizer,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A8,Pfizer,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A9,Pfizer,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A10,Pfizer,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A11,Pfizer,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",A12,NTC,Spike+Ori,,,"FAM, SUN, CY5, Quasar",Traces,,
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B1,Pfizer,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B2,Pfizer,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B3,Pfizer,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B4,Pfizer,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B5,Pfizer,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B6,Pfizer,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B7,Pfizer,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B8,Pfizer,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B9,Pfizer,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B10,Pfizer,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B11,Pfizer,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",B12,NTC,Spike+Ori,,,"FAM, SUN, CY5, Quasar",Traces,,
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C1,Pfizer,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C2,Pfizer,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C3,Pfizer,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C4,Pfizer,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C5,Pfizer,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C6,Pfizer,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C7,Pfizer,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C8,Pfizer,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C9,Pfizer,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C10,Pfizer,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C11,Pfizer,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",C12,NTC,Spike+Ori,,,"FAM, SUN, CY5, Quasar",Traces,,
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D1,Moderna,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D2,Moderna,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D3,Moderna,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D4,Moderna,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D5,Moderna,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D6,Moderna,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D7,Moderna,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D8,Moderna,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D9,Moderna,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D10,Moderna,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D11,Moderna,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",D12,NTC,Spike+Ori,,,"FAM, SUN, CY5, Quasar",Traces,,
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E1,Moderna,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E2,Moderna,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E3,Moderna,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E4,Moderna,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E5,Moderna,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E6,Moderna,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E7,Moderna,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E8,Moderna,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E9,Moderna,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E10,Moderna,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E11,Moderna,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",E12,NTC,Spike+Ori,,,"FAM, SUN, CY5, Quasar",Traces,,
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F1,Moderna,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F2,Moderna,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F3,Moderna,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F4,Moderna,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F5,Moderna,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F6,Moderna,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F7,Moderna,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F8,Moderna,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F9,Moderna,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F10,Moderna,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F11,Moderna,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",F12,NTC,Spike+Ori,,,"FAM, SUN, CY5, Quasar",Traces,,
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G1,Pfizer,Spike+Ori,40,,"SYBR, CY5, Quasar",Traces,45,Pfizer_Ori_45
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G2,Pfizer,Spike+Ori,50,,"SYBR, CY5, Quasar",Traces,48,Moderna_Ori_48
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G3,Pfizer,Spike+Ori,60,,"SYBR, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G4,Pfizer,Spike+Ori,70,,"SYBR, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G5,Pfizer,Spike+Ori,80,,"SYBR, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G6,Pfizer,Spike+Ori,90,,"SYBR, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G7,Pfizer,Spike+Ori,100,,"SYBR, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G8,Pfizer,Spike+Ori,150,,"SYBR, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G9,Pfizer,Spike+Ori,200,,"SYBR, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G10,Pfizer,Spike+Ori,250,,"SYBR, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G11,Pfizer,Spike+Ori,300,,"SYBR, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",G12,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces,,
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H1,Moderna,Spike+Ori,40,,"SYBR, CY5, Quasar",Traces,45,Pfizer_Ori_45
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H2,Moderna,Spike+Ori,50,,"SYBR, CY5, Quasar",Traces,48,Moderna_Ori_48
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H3,Moderna,Spike+Ori,60,,"SYBR, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H4,Moderna,Spike+Ori,70,,"SYBR, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H5,Moderna,Spike+Ori,80,,"SYBR, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H6,Moderna,Spike+Ori,90,,"SYBR, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H7,Moderna,Spike+Ori,100,,"SYBR, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H8,Moderna,Spike+Ori,150,,"SYBR, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H9,Moderna,Spike+Ori,200,,"SYBR, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H10,Moderna,Spike+Ori,250,,"SYBR, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H11,Moderna,Spike+Ori,300,,"SYBR, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+9,"Vaccine triplicates — Pfizer vs Moderna, 40–300 bp, dual LIDAR + dual TaqMan + SYBR",H12,NTC,Spike+Ori,,,"SYBR, CY5, Quasar",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A1,gBlock,Spike,40,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A2,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A3,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A4,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A5,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A6,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A7,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A8,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A9,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A10,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",A11,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B1,gBlock,Spike,40,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B2,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B3,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B4,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B5,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B6,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B7,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B8,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B9,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B10,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",B11,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C1,gBlock,Spike,40,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C2,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C3,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C4,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C5,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C6,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C7,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C8,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C9,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C10,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",C11,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D1,gBlock,Spike,40,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D2,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D3,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D4,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D5,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D6,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D7,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D8,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D9,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D10,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",D11,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E1,gBlock,Spike,40,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E2,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E3,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E4,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E5,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E6,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E7,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E8,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E9,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E10,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",E11,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F1,gBlock,Spike,40,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F2,gBlock,Spike,50,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F3,gBlock,Spike,60,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F4,gBlock,Spike,70,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F5,gBlock,Spike,80,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F6,gBlock,Spike,90,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F7,gBlock,Spike,100,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F8,gBlock,Spike,150,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F9,gBlock,Spike,200,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F10,gBlock,Spike,250,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",F11,gBlock,Spike,300,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G1,NTC,Spike,40,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G2,NTC,Spike,50,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G3,NTC,Spike,60,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G4,NTC,Spike,70,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G5,NTC,Spike,80,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G6,NTC,Spike,90,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G7,NTC,Spike,100,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G8,NTC,Spike,150,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G9,NTC,Spike,200,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G10,NTC,Spike,250,,"SYBR, CY5",Traces,,
+10,"Standard curve V2 — SYBR + Cy5 on Pfizer Spike, 40–300 bp (row C repaired)",G11,NTC,Spike,300,,"SYBR, CY5",Traces,,
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",A11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",B11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",C11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",D11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",E11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",F11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G1,NTC,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G2,NTC,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G3,NTC,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G4,NTC,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G5,NTC,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G6,NTC,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G7,NTC,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G8,NTC,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G9,NTC,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G10,NTC,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+11,"Standard curve V2 — 4-plex on Pfizer, 40–300 bp (row C repaired, CT003675)",G11,NTC,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",A11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",B11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",C11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",D11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",E11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",F11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G1,NTC,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G2,NTC,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G3,NTC,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G4,NTC,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G5,NTC,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G6,NTC,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G7,NTC,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G8,NTC,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G9,NTC,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G10,NTC,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+12,"Standard curve — 4-plex on Moderna, 40–300 bp (the FAM/HEX efficiency source)",G11,NTC,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A1,Pfizer,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A2,Pfizer,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A3,Pfizer,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A4,Pfizer,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A5,Pfizer,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A6,Pfizer,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A7,Pfizer,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A8,Pfizer,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A9,Pfizer,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A10,Pfizer,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A11,Pfizer,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",A12,NTC,Spike+Ori,,,"FAM, SUN, CY5, Quasar",Traces,,
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B1,Pfizer,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B2,Pfizer,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B3,Pfizer,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B4,Pfizer,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B5,Pfizer,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B6,Pfizer,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B7,Pfizer,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B8,Pfizer,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B9,Pfizer,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B10,Pfizer,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B11,Pfizer,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",B12,NTC,Spike+Ori,,,"FAM, SUN, CY5, Quasar",Traces,,
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C1,Pfizer,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C2,Pfizer,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C3,Pfizer,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C4,Pfizer,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C5,Pfizer,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C6,Pfizer,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C7,Pfizer,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C8,Pfizer,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C9,Pfizer,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C10,Pfizer,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C11,Pfizer,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",C12,NTC,Spike+Ori,,,"FAM, SUN, CY5, Quasar",Traces,,
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G1,gBlock,Spike+Ori,40,,"FAM, SUN, CY5, Quasar",Traces,45,Pfizer_Ori_45
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G2,gBlock,Spike+Ori,50,,"FAM, SUN, CY5, Quasar",Traces,48,Moderna_Ori_48
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G3,gBlock,Spike+Ori,60,,"FAM, SUN, CY5, Quasar",Traces,65,LIDAR_Ori_R_60
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G4,gBlock,Spike+Ori,70,,"FAM, SUN, CY5, Quasar",Traces,75,LIDAR_Ori_R_70
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G5,gBlock,Spike+Ori,80,,"FAM, SUN, CY5, Quasar",Traces,85,LIDAR_Ori_R_80
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G6,gBlock,Spike+Ori,90,,"FAM, SUN, CY5, Quasar",Traces,95,LIDAR_Ori_R_90
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G7,gBlock,Spike+Ori,100,,"FAM, SUN, CY5, Quasar",Traces,105,LIDAR_Ori_R_100
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G8,gBlock,Spike+Ori,150,,"FAM, SUN, CY5, Quasar",Traces,145,LIDAR_Ori_R_150
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G9,gBlock,Spike+Ori,200,,"FAM, SUN, CY5, Quasar",Traces,197,LIDAR_Ori_R_200
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G10,gBlock,Spike+Ori,250,,"FAM, SUN, CY5, Quasar",Traces,263,LIDAR_Ori_R_250
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G11,gBlock,Spike+Ori,300,,"FAM, SUN, CY5, Quasar",Traces,311,LIDAR_Ori_R_300
+13,"On-plate gBlock control — Pfizer vax triplicate vs gBlock, 40–300 bp, dual LIDAR + dual TaqMan, 45 cycles",G12,NTC,Spike+Ori,,,"FAM, SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",A1,gBlock,,Cy5 Spike Direct × FAM reverse Spike 200; no added FAM TaqMan,,"FAM, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",A2,gBlock,,Cy5 Spike Direct × FAM reverse Spike 200 + FAM TaqMan,,"FAM, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",A3,gBlock,,Quasar Direct Ori × SUN reverse Ori 90; no TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",A4,gBlock,,Quasar Direct Ori × SUN reverse Ori 90 + HEX/SUN Ori TaqMan,,"SUN, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",A5,gBlock,,Quasar Direct Ori × Texas Red reverse Ori 200; no TaqMan,,"FAM, SUN, TXRED, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",A6,gBlock,,Quasar Direct Ori × Texas Red reverse Ori 200 + HEX/SUN Ori TaqMan,,"SUN, TXRED, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",A7,gBlock,,Quasar Direct Ori × Cy5 reverse Ori 100; no TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",A8,gBlock,,Quasar Direct Ori × Cy5 reverse Ori 100 + HEX/SUN Ori TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",A9,gBlock,,Dual LIDAR only (operator description); primer identities not specified,,"CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",A10,Primer-omission blank,,Intended +SYBR condition; primers omitted — blank,,"SYBR, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",B1,gBlock,,Cy5 Spike Direct × FAM reverse Spike 200; no added FAM TaqMan,,"FAM, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",B2,gBlock,,Cy5 Spike Direct × FAM reverse Spike 200 + FAM TaqMan,,"FAM, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",B3,gBlock,,Quasar Direct Ori × SUN reverse Ori 90; no TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",B4,gBlock,,Quasar Direct Ori × SUN reverse Ori 90 + HEX/SUN Ori TaqMan,,"SUN, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",B5,gBlock,,Quasar Direct Ori × Texas Red reverse Ori 200; no TaqMan,,"FAM, SUN, TXRED, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",B6,gBlock,,Quasar Direct Ori × Texas Red reverse Ori 200 + HEX/SUN Ori TaqMan,,"SUN, TXRED, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",B7,gBlock,,Quasar Direct Ori × Cy5 reverse Ori 100; no TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",B8,gBlock,,Quasar Direct Ori × Cy5 reverse Ori 100 + HEX/SUN Ori TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",B9,gBlock,,Dual LIDAR only (operator description); primer identities not specified,,"CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",B10,Primer-omission blank,,Intended +SYBR condition; primers omitted — blank,,"SYBR, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",C1,gBlock,,Cy5 Spike Direct × FAM reverse Spike 200; no added FAM TaqMan,,"FAM, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",C2,gBlock,,Cy5 Spike Direct × FAM reverse Spike 200 + FAM TaqMan,,"FAM, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",C3,gBlock,,Quasar Direct Ori × SUN reverse Ori 90; no TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",C4,gBlock,,Quasar Direct Ori × SUN reverse Ori 90 + HEX/SUN Ori TaqMan,,"SUN, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",C5,gBlock,,Quasar Direct Ori × Texas Red reverse Ori 200; no TaqMan,,"FAM, SUN, TXRED, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",C6,gBlock,,Quasar Direct Ori × Texas Red reverse Ori 200 + HEX/SUN Ori TaqMan,,"SUN, TXRED, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",C7,gBlock,,Quasar Direct Ori × Cy5 reverse Ori 100; no TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",C8,gBlock,,Quasar Direct Ori × Cy5 reverse Ori 100 + HEX/SUN Ori TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",C9,gBlock,,Dual LIDAR only (operator description); primer identities not specified,,"CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",C10,Primer-omission blank,,Intended +SYBR condition; primers omitted — blank,,"SYBR, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",D1,NTC,,Cy5 Spike Direct × FAM reverse Spike 200; no added FAM TaqMan,,"FAM, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",D2,NTC,,Cy5 Spike Direct × FAM reverse Spike 200 + FAM TaqMan,,"FAM, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",D3,NTC,,Quasar Direct Ori × SUN reverse Ori 90; no TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",D4,NTC,,Quasar Direct Ori × SUN reverse Ori 90 + HEX/SUN Ori TaqMan,,"SUN, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",D5,NTC,,Quasar Direct Ori × Texas Red reverse Ori 200; no TaqMan,,"FAM, SUN, TXRED, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",D6,NTC,,Quasar Direct Ori × Texas Red reverse Ori 200 + HEX/SUN Ori TaqMan,,"SUN, TXRED, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",D7,NTC,,Quasar Direct Ori × Cy5 reverse Ori 100; no TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",D8,NTC,,Quasar Direct Ori × Cy5 reverse Ori 100 + HEX/SUN Ori TaqMan,,"SUN, CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",D9,NTC,,Dual LIDAR only (operator description); primer identities not specified,,"CY5, Quasar",Traces,,
+14,"3D LIDAR — two labeled primers ± TaqMan, 18 Sep 2026",D10,Primer-omission blank,,Intended +SYBR condition; primers omitted — blank,,"SYBR, CY5, Quasar",Traces,,
+15,HF-Spike · 22 Dec · Bio-Rad,A1,gBlock,HF-Spike,51,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,B1,gBlock,HF-Spike,51,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,C1,gBlock,HF-Spike,51,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,D1,gBlock,HF-Spike,51,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,E1,gBlock,HF-Spike,51,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,H1,NTC,HF-Spike,51,,"SYBR, Cy5",HF-Spike control,,
+15,HF-Spike · 22 Dec · Bio-Rad,A2,gBlock,HF-Spike,68,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,B2,gBlock,HF-Spike,68,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,C2,gBlock,HF-Spike,68,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,D2,gBlock,HF-Spike,68,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,E2,gBlock,HF-Spike,68,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,H2,NTC,HF-Spike,68,,"SYBR, Cy5",HF-Spike control,,
+15,HF-Spike · 22 Dec · Bio-Rad,A3,gBlock,HF-Spike,89,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,B3,gBlock,HF-Spike,89,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,C3,gBlock,HF-Spike,89,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,D3,gBlock,HF-Spike,89,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,E3,gBlock,HF-Spike,89,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,H3,NTC,HF-Spike,89,,"SYBR, Cy5",HF-Spike control,,
+15,HF-Spike · 22 Dec · Bio-Rad,A4,gBlock,HF-Spike,105,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,B4,gBlock,HF-Spike,105,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,C4,gBlock,HF-Spike,105,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,D4,gBlock,HF-Spike,105,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,E4,gBlock,HF-Spike,105,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,H4,NTC,HF-Spike,105,,"SYBR, Cy5",HF-Spike control,,
+15,HF-Spike · 22 Dec · Bio-Rad,A5,gBlock,HF-Spike,152,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,B5,gBlock,HF-Spike,152,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,C5,gBlock,HF-Spike,152,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,D5,gBlock,HF-Spike,152,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,E5,gBlock,HF-Spike,152,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,H5,NTC,HF-Spike,152,,"SYBR, Cy5",HF-Spike control,,
+15,HF-Spike · 22 Dec · Bio-Rad,A6,gBlock,HF-Spike,204,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,B6,gBlock,HF-Spike,204,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,C6,gBlock,HF-Spike,204,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,D6,gBlock,HF-Spike,204,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,E6,gBlock,HF-Spike,204,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,H6,NTC,HF-Spike,204,,"SYBR, Cy5",HF-Spike control,,
+15,HF-Spike · 22 Dec · Bio-Rad,A7,gBlock,HF-Spike,248,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,B7,gBlock,HF-Spike,248,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,C7,gBlock,HF-Spike,248,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,D7,gBlock,HF-Spike,248,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,E7,gBlock,HF-Spike,248,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,H7,NTC,HF-Spike,248,,"SYBR, Cy5",HF-Spike control,,
+15,HF-Spike · 22 Dec · Bio-Rad,A8,gBlock,HF-Spike,303,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,B8,gBlock,HF-Spike,303,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,C8,gBlock,HF-Spike,303,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,D8,gBlock,HF-Spike,303,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,E8,gBlock,HF-Spike,303,,"SYBR, Cy5",Standard curves,,
+15,HF-Spike · 22 Dec · Bio-Rad,H8,NTC,HF-Spike,303,,"SYBR, Cy5",HF-Spike control,,
+16,HF-Spike · 22 Dec · MIC,1,gBlock,HF-Spike,51,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,2,gBlock,HF-Spike,51,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,3,gBlock,HF-Spike,51,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,4,gBlock,HF-Spike,51,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,5,gBlock,HF-Spike,51,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,6,NTC,HF-Spike,51,,"SYBR, Cy5 LIDAR",HF-Spike control,,
+16,HF-Spike · 22 Dec · MIC,7,gBlock,HF-Spike,68,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,8,gBlock,HF-Spike,68,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,9,gBlock,HF-Spike,68,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,10,gBlock,HF-Spike,68,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,11,gBlock,HF-Spike,68,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,12,NTC,HF-Spike,68,,"SYBR, Cy5 LIDAR",HF-Spike control,,
+16,HF-Spike · 22 Dec · MIC,13,gBlock,HF-Spike,89,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,14,gBlock,HF-Spike,89,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,15,gBlock,HF-Spike,89,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,16,gBlock,HF-Spike,89,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,17,gBlock,HF-Spike,89,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,18,NTC,HF-Spike,89,,"SYBR, Cy5 LIDAR",HF-Spike control,,
+16,HF-Spike · 22 Dec · MIC,19,gBlock,HF-Spike,105,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,20,gBlock,HF-Spike,105,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,21,gBlock,HF-Spike,105,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,22,gBlock,HF-Spike,105,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,23,gBlock,HF-Spike,105,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,24,NTC,HF-Spike,105,,"SYBR, Cy5 LIDAR",HF-Spike control,,
+16,HF-Spike · 22 Dec · MIC,25,gBlock,HF-Spike,152,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,26,gBlock,HF-Spike,152,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,27,gBlock,HF-Spike,152,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,28,gBlock,HF-Spike,152,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,29,gBlock,HF-Spike,152,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,30,NTC,HF-Spike,152,,"SYBR, Cy5 LIDAR",HF-Spike control,,
+16,HF-Spike · 22 Dec · MIC,31,gBlock,HF-Spike,204,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,32,gBlock,HF-Spike,204,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,33,gBlock,HF-Spike,204,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,34,gBlock,HF-Spike,204,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,35,gBlock,HF-Spike,204,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,36,NTC,HF-Spike,204,,"SYBR, Cy5 LIDAR",HF-Spike control,,
+16,HF-Spike · 22 Dec · MIC,37,gBlock,HF-Spike,248,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,38,gBlock,HF-Spike,248,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,39,gBlock,HF-Spike,248,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,40,gBlock,HF-Spike,248,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,41,gBlock,HF-Spike,248,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,42,NTC,HF-Spike,248,,"SYBR, Cy5 LIDAR",HF-Spike control,,
+16,HF-Spike · 22 Dec · MIC,43,gBlock,HF-Spike,303,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,44,gBlock,HF-Spike,303,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,45,gBlock,HF-Spike,303,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,46,gBlock,HF-Spike,303,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,47,gBlock,HF-Spike,303,,"SYBR, Cy5 LIDAR",Standard curves,,
+16,HF-Spike · 22 Dec · MIC,48,NTC,HF-Spike,303,,"SYBR, Cy5 LIDAR",HF-Spike control,,
+17,HF-Spike · 28 Dec · Bio-Rad,A1,Pfizer,HF-Spike,51,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,B1,Pfizer,HF-Spike,51,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,C1,Pfizer,HF-Spike,51,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,D1,gBlock,HF-Spike,51,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,E1,gBlock,HF-Spike,51,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,F1,gBlock,HF-Spike,51,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,G1,gBlock,HF-Spike,51,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,H1,NTC,HF-Spike,51,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,A2,Pfizer,HF-Spike,68,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,B2,Pfizer,HF-Spike,68,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,C2,Pfizer,HF-Spike,68,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,D2,gBlock,HF-Spike,68,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,E2,gBlock,HF-Spike,68,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,F2,gBlock,HF-Spike,68,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,G2,gBlock,HF-Spike,68,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,H2,NTC,HF-Spike,68,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,A3,Pfizer,HF-Spike,89,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,B3,Pfizer,HF-Spike,89,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,C3,Pfizer,HF-Spike,89,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,D3,gBlock,HF-Spike,89,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,E3,gBlock,HF-Spike,89,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,F3,gBlock,HF-Spike,89,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,G3,gBlock,HF-Spike,89,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,H3,NTC,HF-Spike,89,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,A4,Pfizer,HF-Spike,105,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,B4,Pfizer,HF-Spike,105,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,C4,Pfizer,HF-Spike,105,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,D4,gBlock,HF-Spike,105,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,E4,gBlock,HF-Spike,105,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,F4,gBlock,HF-Spike,105,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,G4,gBlock,HF-Spike,105,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,H4,NTC,HF-Spike,105,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,A5,Pfizer,HF-Spike,152,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,B5,Pfizer,HF-Spike,152,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,C5,Pfizer,HF-Spike,152,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,D5,gBlock,HF-Spike,152,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,E5,gBlock,HF-Spike,152,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,F5,gBlock,HF-Spike,152,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,G5,gBlock,HF-Spike,152,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,H5,NTC,HF-Spike,152,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,A6,Pfizer,HF-Spike,204,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,B6,Pfizer,HF-Spike,204,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,C6,Pfizer,HF-Spike,204,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,D6,gBlock,HF-Spike,204,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,E6,gBlock,HF-Spike,204,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,F6,gBlock,HF-Spike,204,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,G6,gBlock,HF-Spike,204,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,H6,NTC,HF-Spike,204,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,A7,Pfizer,HF-Spike,248,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,B7,Pfizer,HF-Spike,248,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,C7,Pfizer,HF-Spike,248,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,D7,gBlock,HF-Spike,248,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,E7,gBlock,HF-Spike,248,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,F7,gBlock,HF-Spike,248,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,G7,gBlock,HF-Spike,248,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,H7,NTC,HF-Spike,248,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,A8,Pfizer,HF-Spike,303,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,B8,Pfizer,HF-Spike,303,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,C8,Pfizer,HF-Spike,303,EN9581,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,D8,gBlock,HF-Spike,303,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,E8,gBlock,HF-Spike,303,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,F8,gBlock,HF-Spike,303,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,G8,gBlock,HF-Spike,303,,"Cy5, SYBR",Figure_8_well_data.csv,,
+17,HF-Spike · 28 Dec · Bio-Rad,H8,NTC,HF-Spike,303,,"Cy5, SYBR",Figure_8_well_data.csv,,

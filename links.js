@@ -8,7 +8,7 @@
 window.LIDAR_SITE = {
   links: {
     // Zenodo record for the manuscript / data deposit
-    zenodo:  { label: "Zenodo",        url: "" },
+    zenodo:  { label: "Zenodo",        url: "https://zenodo.org/records/25775250" },
     // Nostr post, as shown on Primal (https://primal.net/e/nevent1...)
     nostr:   { label: "Nostr (Primal)", url: "" },
     // Bitcoin etch transaction on Mempool (https://mempool.space/tx/<txid>)
@@ -16,10 +16,10 @@ window.LIDAR_SITE = {
   },
 
   // DOI shown in the "Cite this" block. Leave "" for the placeholder.
-  doi: "",
+  doi: "10.5281/zenodo.25775250",
 
   // Preprint / journal citation line (DOI is appended automatically).
-  citation: "McKernan K, McKernan C, Kane B, Houde N, Carvalho J, Helbert Y. LIDAR enables multichannel high resolution melting and short amplicon quantification. Medicinal Genomics, Beverly, MA, USA.",
+  citation: "McKernan K, McKernan C, Kane B, Houde N, Carvalho J, Helbert Y. LIDAR enables multichannel high resolution melting and short amplicon quantification. Zenodo; 2026.",
 
   // Giscus comments (backed by GitHub Discussions).
   // Giscus only works on a PUBLIC repository with Discussions enabled.

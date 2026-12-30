@@ -19,7 +19,7 @@ window.LIDAR_SITE = {
   doi: "10.5281/zenodo.25775250",
 
   // Preprint / journal citation line (DOI is appended automatically).
-  citation: "McKernan K, McKernan C, Kane B, Houde N, Carvalho J, Helbert Y. LIDAR enables multichannel high resolution melting and short amplicon quantification. Zenodo; 2026.",
+  citation: "McKernan K, McKernan C, Kane B, Houde N, Carvalho J, Helbert Y. LIDAR enables multichannel high resolution melting and short amplicon quantification. Zenodo; 2027.",
 
   // Giscus comments (backed by GitHub Discussions).
   // Giscus only works on a PUBLIC repository with Discussions enabled.

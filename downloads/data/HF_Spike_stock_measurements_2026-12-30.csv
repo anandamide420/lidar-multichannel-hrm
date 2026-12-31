@@ -1,0 +1,5 @@
+date,sample,method,reading,raw_value,dilution_factor,stock_ng_per_uL,notes
+2026-12-30,HF-Spike gBlock,Qubit dsDNA HS,1,15.7 ng/mL in tube,,1.57,
+2026-12-30,HF-Spike gBlock,Qubit dsDNA HS,2,16.6 ng/mL in tube,,1.66,
+2026-12-30,HF-Spike gBlock,Qubit dsDNA HS,3,16.3 ng/mL in tube,,1.63,
+2026-12-30,HF-Spike gBlock,Agilent TapeStation HS,1,367 pg/uL,5,1.835,"401 bp main peak, 99.04% integrated area; minor 1200 bp peak 0.96%"

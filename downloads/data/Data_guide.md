@@ -1,4 +1,4 @@
-# Data guide for manuscript v8.55
+# Data guide for manuscript v8.57
 
 Open LIDAR_Viewer_Publication_V84_HF.html locally in a current browser. Standard curves offers four views. Original arrays retains the eight reference runs. HF-Spike compares the two December 22 instruments. The December 28 view shows the 16 Figure 8 standard curves. Figure S6c compares Cq extraction rules for the earlier four-plex plate.
 
@@ -49,3 +49,11 @@ The graphical abstract plots delta_Cq at each length minus delta_Cq at 51 bp for
 For Figure 8, SYBR and SYBR Green denote the instrument channel used for the DNA-binding dye in NEB Luna Universal qPCR Master Mix (M3003X). Table S5 gives the reaction composition. Vaccine wells (A–C) and gBlock wells (D–G) each received 2 µL of the corresponding dilution in a 20 µL reaction.
 
 Figure_S10.png is the original photograph of two vials labeled EN9581, with a printed expiry of 05/2021. Table S5 describes the single-vial experiment and the final 0.05% Triton X-100 concentration in vaccine wells.
+
+## Plasmid-equivalent DNA per dose
+
+Figure 9 in the Results of the main paper and Section S7 of the supplement convert the December 28 Figure 8 plate (one BNT162b2 vial, lot EN9581) to raw plasmid-equivalent nanograms per dose.
+
+HF_Spike_stock_measurements_2026-12-30.csv lists the December 30, 2026 measurements of the 383 bp HF-Spike-RBD gBlock stock: three Qubit dsDNA HS readings and one Agilent TapeStation HS reading taken after a 1:5 dilution. The stock concentration used is the equal-weight mean of the Qubit mean (1.62 ng/µL) and the TapeStation value (1.835 ng/µL), 1.7275 ng/µL, compared with the nominal 1 ng/µL from the IDT specification.
+
+Figure8_ng_per_dose_measured_stock.csv gives raw plasmid-equivalent ng/dose for each HF-Spike length and reporter (Cy5 LIDAR and SYBR Green), calculated from the Figure 8 Cq values at 300 RFU with a 300 µL dose and a 7,824 bp plasmid. Columns give the value at the nominal 1 ng/µL stock, at the Qubit mean, at the TapeStation value and at the method mean of 1.7275 ng/µL, plus the Poisson-adjusted value at the method mean. Figure 9 and Table S7 report the raw values at 1.7275 ng/µL. Rows marked Above range (51–105 bp) have vaccine means above the top standard and are extrapolated.

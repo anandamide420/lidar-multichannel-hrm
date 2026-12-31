@@ -1,0 +1,17 @@
+reporter,bp,range,raw_at_1.00,raw_qubit_1.62,raw_tapestation_1.835,raw_method_mean_1.728,poisson_method_mean
+CY5,51,Above range,77.51,125.56,142.23,133.9,293.46
+CY5,68,Above range,35.36,57.29,64.89,61.09,173.91
+CY5,89,Above range,20.36,32.99,37.37,35.18,138.35
+CY5,105,Above range,15.78,25.56,28.95,27.25,137.1
+CY5,152,Within range,6.04,9.78,11.08,10.43,108.15
+CY5,204,Within range,3.05,4.95,5.6,5.27,121.7
+CY5,248,Within range,1.55,2.51,2.84,2.67,121.39
+CY5,303,Within range,1.62,2.62,2.97,2.79,295.47
+SYBR,51,Above range,70.06,113.49,128.55,121.02,266.68
+SYBR,68,Above range,28.25,45.76,51.84,48.8,139.95
+SYBR,89,Above range,17.81,28.86,32.69,30.77,122.18
+SYBR,105,Above range,12.74,20.65,23.39,22.02,112.0
+SYBR,152,Within range,5.0,8.1,9.18,8.64,91.03
+SYBR,204,Within range,2.52,4.09,4.63,4.36,102.73
+SYBR,248,Within range,1.35,2.19,2.48,2.33,108.75
+SYBR,303,Within range,1.31,2.13,2.41,2.27,247.88

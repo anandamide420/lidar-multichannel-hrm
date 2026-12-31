@@ -1,4 +1,4 @@
-# Data guide for manuscript v8.57
+# Data guide for manuscript v8.58
 
 Open LIDAR_Viewer_Publication_V84_HF.html locally in a current browser. Standard curves offers four views. Original arrays retains the eight reference runs. HF-Spike compares the two December 22 instruments. The December 28 view shows the 16 Figure 8 standard curves. Figure S6c compares Cq extraction rules for the earlier four-plex plate.
 

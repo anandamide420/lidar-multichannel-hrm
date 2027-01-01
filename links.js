@@ -12,7 +12,7 @@ window.LIDAR_SITE = {
     // Nostr post, as shown on Primal (https://primal.net/e/nevent1...)
     nostr:   { label: "Nostr (Primal)", url: "https://primal.net/e/nevent1qqsqvu7krm2sk2dqeazt43fuy563p7dcwn2wpjqtjuwt0sdsh3ltc7ghsuh90" },
     // Bitcoin etch transaction on Mempool (https://mempool.space/tx/<txid>)
-    bitcoin: { label: "Bitcoin Etch",  url: "" }
+    bitcoin: { label: "Bitcoin Etch",  url: "https://mempool.space/tx/755bf7ea1b8aec83acacbba7bd67dcbcc606073926ca62d5a8658c25f6491e51" }
   },
 
   // DOI shown in the "Cite this" block. Leave "" for the placeholder.

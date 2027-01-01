@@ -24,7 +24,7 @@ window.LIDAR_SITE = {
   // GoatCounter visitor analytics (free, cookie-free). Put the site code here,
   // e.g. "lidar-hrm" for https://lidar-hrm.goatcounter.com. Leave "" to disable.
   // Page views plus clicks on downloads and the viewer are counted.
-  goatcounter: "",
+  goatcounter: "lidar-hrm",
 
   // Giscus comments (backed by GitHub Discussions).
   // Giscus only works on a PUBLIC repository with Discussions enabled.

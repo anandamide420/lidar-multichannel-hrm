@@ -5,7 +5,7 @@ by Kevin McKernan, Caleb McKernan, Brendan Kane, Nathan Houde, Juliana Carvalho 
 
 Styled as a sibling of the [3D LIDAR TYM plate viewer site](https://anandamide420.github.io/tym-3d-lidar-plate-viewer/): same slate palette, top bar, pill links (Zenodo / Nostr / Bitcoin Etch), download buttons and slide-out Giscus comments drawer.
 
-> **Status: pre-launch, private.** This repository is private, GitHub Pages is **not** enabled, and the page is marked `noindex`.
+> **Status: live.** Published January 1, 2027 at https://anandamide420.github.io/lidar-multichannel-hrm/
 > On a personal GitHub plan, a Pages site built from a private repository is still publicly reachable, so do not enable Pages until the manuscript is ready to be public.
 
 ## What's on the page
@@ -32,7 +32,7 @@ Styled as a sibling of the [3D LIDAR TYM plate viewer site](https://anandamide42
 | `viewer/` | Interactive LIDAR publication plate viewer (single self-contained HTML file) |
 | `downloads/` | Manuscript and supplement PDFs, and `LIDAR_source_data.zip` |
 | `downloads/data/` | Individual CSVs, FASTA and data guide |
-| `robots.txt` | Disallows all crawlers (pre-launch) |
+| `robots.txt` | Allows all crawlers |
 | `.nojekyll` | Serve files as-is on GitHub Pages |
 
 Static only, no build step. It works by opening `index.html` directly from disk (`file://`) or from any static server.

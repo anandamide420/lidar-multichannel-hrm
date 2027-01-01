@@ -10,7 +10,7 @@ window.LIDAR_SITE = {
     // Zenodo record for the manuscript / data deposit
     zenodo:  { label: "Zenodo",        url: "https://zenodo.org/records/25775250" },
     // Nostr post, as shown on Primal (https://primal.net/e/nevent1...)
-    nostr:   { label: "Nostr (Primal)", url: "" },
+    nostr:   { label: "Nostr (Primal)", url: "https://primal.net/e/nevent1qqsqvu7krm2sk2dqeazt43fuy563p7dcwn2wpjqtjuwt0sdsh3ltc7ghsuh90" },
     // Bitcoin etch transaction on Mempool (https://mempool.space/tx/<txid>)
     bitcoin: { label: "Bitcoin Etch",  url: "" }
   },
